@@ -338,7 +338,7 @@
         <span class="row1">${isNew ? '<em class="new">NEW</em>' : ''}${p.fav[j.url] ? '<em class="heart">❤</em>' : ''}${p.prac[j.url] ? '<em class="prac">🎯</em>' : ''}<strong>${esc(j.title)}</strong></span>
         <span class="co">${esc(j.company)} · ${esc(j.location || '')}</span>
         <span class="row3"><b${j.salary ? '' : ' class="nopay"'}>${esc(j.salary || (j.commission ? '没写底薪' : '没写薪资'))}</b><i>${esc(when(j))}</i></span>
-        <span class="tags">${tab === 'hidden' ? required(j).filter(x => fit(x) === 'no').map(x => chip('× ' + x.label.slice(0, 18), 'warn')).join('') : ''}${tab !== 'list' && j.commissionType === 'only' ? chip('纯佣金','gold') : ''}${st ? chip(st + ((tab === 'fav' || tab === 'prac') && p[tab][j.url]?.appliedAt && st !== '想申请' ? ' · ' + fmtD(p[tab][j.url].appliedAt) + ' 申请' : ''),'green') : ''}${expired ? chip('已超过 30 天','warn') : ''}${tab === 'ni' ? chip('标记于 ' + markedAt(p.ni[j.url]?.at), 'neutral') : ''}${tab === 'list' ? cardTags(r) : ''}</span>
+        <span class="tags">${tab === 'hidden' ? required(j).filter(x => fit(x) === 'no').map(x => chip('× ' + x.label.slice(0, 18), 'warn')).join('') : ''}${tab !== 'list' && j.commissionType === 'only' ? chip('纯佣金','gold') : ''}${st ? chip(st + ((tab === 'fav' || tab === 'prac') && p[tab][j.url]?.appliedAt && st !== '想申请' ? ' · ' + fmtD(p[tab][j.url].appliedAt) + ' 申请' : ''),'green') : ''}${expired ? chip(a !== null && a > 30 ? '超过 30 天' : '已下架','old30') : ''}${tab === 'ni' ? chip('标记于 ' + markedAt(p.ni[j.url]?.at), 'neutral') : ''}${tab === 'list' ? cardTags(r) : ''}</span>
       </button>`;
     }).join('') : `<p class="empty">${tab === 'fav' ? '还没有收藏' : tab === 'prac' ? '还没有练习' : tab === 'ni' ? '没有' : tab === 'hidden' ? '没有<br><button class="primary" id="go-set">我的条件</button>' : '没有符合的职位'}</p>`) + pagerBot;
     if (tab === 'ni' && rows.length) $('list').querySelector('.pager.top')?.insertAdjacentHTML('afterend', '<p class="ni-hint">按标记时间排，最新标记的在最上面；点开后按「恢复」放回列表</p>');
@@ -397,7 +397,7 @@
       <div class="d-head">
         <h2>${esc(j.title)}</h2>
         <p class="co"><b>${esc(j.company)}</b> · ${esc(j.location || '')} · ${esc(when(j))} · ${esc(j.source)}</p>
-        ${j.commissionType === 'only' || gone ? `<div class="tags">${j.commissionType === 'only' ? chip('纯佣金','gold') : ''}${gone ? chip('已超过 30 天／已下架','warn') : ''}</div>` : ''}
+        ${j.commissionType === 'only' || gone ? `<div class="tags">${j.commissionType === 'only' ? chip('纯佣金','gold') : ''}${gone ? chip(a !== null && a > 30 ? '超过 30 天' : '已下架','old30') : ''}</div>${gone && (fav || prac) ? '<p class="old30-note">已不在职位列表，' + (fav ? '收藏' : '练习') + '会一直保留，不会自动删除。</p>' : ''}` : ''}
         ${readOnly() ? `<p class="ro">👀 这是 ${store.profile} 的档案，只能看，不能改。${fav ? ' · ❤ 已收藏' + (fav.stage ? '（' + esc(fav.stage) + '）' : '') : ''}${prac ? ' · 🎯 练习' + (prac.stage ? '（' + esc(prac.stage) + '）' : '') : ''}</p>` : ''}
         <div class="actions${readOnly() ? ' ro-hide' : ''}">
           <a class="primary" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">打开原帖 ↗</a>
