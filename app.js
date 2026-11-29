@@ -247,6 +247,8 @@
   };
 
   // 无兴趣只存精简资料（列表用 jobs.json 的完整资料），省同步空间：Google Sheet 一格上限 50,000 字
+  // 无兴趣只同步网址、角色和日期（够分组和 30 天清除用）；标题等从 jobs.json 取
+  const niLite = j => { const o = { url:j.url, role:j.role }; if (j.postedAt) o.postedAt = j.postedAt; else if (j.firstSeen) o.firstSeen = j.firstSeen; return o; };
   const lite = j => ({ url:j.url, title:j.title, company:j.company, location:j.location, region:j.region, role:j.role, source:j.source, postedAt:j.postedAt, firstSeen:j.firstSeen, salary:j.salary });
   const snapshot = j => ({ url:j.url, title:j.title, company:j.company, location:j.location, region:j.region, role:j.role, source:j.source,
     postedAt:j.postedAt, salary:j.salary, basic:j.basic, commission:j.commission, commissionType:j.commissionType, summary:j.summary, sector:j.sector, requirements:j.requirements });
@@ -273,7 +275,7 @@
     }
     const fav = Object.values(p.fav).map(v => byUrl.get(v.job.url) || v.job).filter(forProfile);
     const prac = Object.values(p.prac).map(v => byUrl.get(v.job.url) || v.job).filter(forProfile);
-    const ni = Object.values(p.ni).map(v => byUrl.get(v.job.url) || v.job).filter(forProfile);
+    const ni = Object.entries(p.ni).map(([u, v]) => byUrl.get(u) || { title:'（已不在职位列表）', company:'', location:'', source:'', salary:'', ...v.job, url:u }).filter(forProfile);
     return { list, hidden, fav, prac, ni };
   }
 
@@ -450,7 +452,7 @@
     });
     box.querySelectorAll('.b-ni').forEach(b => b.onclick = () => {
       if (ni) { drop(p, 'ni', j.url); toast('已恢复到列表'); }
-      else { put(p, 'ni', j.url, { job: lite(j), at: new Date().toISOString() }); drop(p, 'fav', j.url); drop(p, 'prac', j.url); toast('已移到「无兴趣」，职位发布满 30 天后自动清除'); if (mobile()) advance = j.url; else selected = ''; }
+      else { put(p, 'ni', j.url, { job: niLite(j), at: new Date().toISOString() }); drop(p, 'fav', j.url); drop(p, 'prac', j.url); toast('已移到「无兴趣」，职位发布满 30 天后自动清除'); if (mobile()) advance = j.url; else selected = ''; }
       save(); render(); if (mobile() && selected !== j.url) $('detail').scrollTop = 0;
     });
     box.querySelectorAll('.b-del').forEach(b => b.onclick = () => confirmDelete(j, prac && !fav ? 'prac' : (tab === 'prac' ? 'prac' : 'fav')));
@@ -727,7 +729,7 @@
   let syncCfg = null, syncStatus = '未连接', syncTimer, syncing = false, syncAgain = false;
   try { syncCfg = JSON.parse(localStorage.getItem(SYNC_KEY)) || null; } catch {}
   const KINDS = ['fav','prac','ni'];
-  const pick = p => ({ fav:p.fav||{}, prac:p.prac||{}, ni:Object.fromEntries(Object.entries(p.ni||{}).map(([u, e]) => [u, { ...e, job: lite(e.job || { url:u }) }])), tomb:p.tomb||{}, facts:p.facts||{}, answers:p.answers||{}, factsAt:p.factsAt||0 });
+  const pick = p => ({ fav:p.fav||{}, prac:p.prac||{}, ni:Object.fromEntries(Object.entries(p.ni||{}).map(([u, e]) => [u, { ...e, job: niLite({ ...(e.job || {}), ...(byUrl.get(u) || {}), url:u }) }])), tomb:p.tomb||{}, facts:p.facts||{}, answers:p.answers||{}, factsAt:p.factsAt||0 });
   const stamp = e => e.upd || Date.parse(e.at) || 0;
   function mergeProfile(a = {}, b = {}) {
     const out = { tomb:{ ...(a.tomb||{}) } };
@@ -767,7 +769,8 @@
       saveLocal();
       if (JSON.stringify(mine) !== JSON.stringify(remote[owner] ? mergeProfile(remote[owner], {}) : null)) {
         const total = JSON.stringify({ ...remote, [owner]: mine }).length;
-        if (total > 45000) toast('同步资料快满了（' + Math.round(total / 1000) + 'k／50k 字），请清掉一些不需要的收藏或无兴趣，或请 Claude 改同步方式');
+        // Apps Script 每 4 万字分一格存，没有 5 万字上限；太大只会让每分钟同步变慢
+        if (total > 500000) toast('同步资料很大了（' + Math.round(total / 1000) + 'k 字），同步可能变慢，可以清掉一些不需要的收藏');
         await fetch(syncCfg.url, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' }, body: JSON.stringify({ t: syncCfg.t, data: mine }) });
       }
       syncStatus = '已同步 · ' + new Date().toLocaleTimeString('zh-MY', { hour:'2-digit', minute:'2-digit' });
