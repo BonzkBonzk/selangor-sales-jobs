@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-11-25T23:30:00+08:00",
+"updatedAt": "2026-11-30T00:30:00+08:00",
 "nextUpdate": "",
 "jobs": [
 {
@@ -1323,110 +1323,6 @@
 "checkedAt": "2026-11-25"
 },
 {
-"url": "https://my.jobstreet.com/job/95526317",
-"source": "JobStreet",
-"title": "Cloud Specialist Engineer (Japanese Speaker)",
-"company": "DXC Technology Malaysia",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "",
-"summary": "云平台（Azure/AWS/GCP）工程师，用日语服务日本客户。同公司另有 Midrange 工程师帖。",
-"requirements": [
-{
-"label": "日语 JLPT N1 或 BJT J2",
-"preferred": false
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00"
-},
-{
-"url": "https://my.jobstreet.com/job/95552105",
-"source": "JobStreet",
-"title": "Midrange Specialist Engineer (Japanese Speaker)",
-"company": "DXC Technology Malaysia",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "",
-"summary": "Windows/Linux/VMware 等中端系统工程师，用日语沟通。",
-"requirements": [
-{
-"label": "日语 JLPT N1 或 BJT J2",
-"preferred": false
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00"
-},
-{
-"url": "https://my.jobstreet.com/job/95528263",
-"source": "JobStreet",
-"title": "AI Model Reinforcement Japanese Speaking Graduate (Platform Responsibility)",
-"company": "TikTok Pte. Ltd.",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "",
-"summary": "TikTok AI 数据／模型评估，日常要和日本市场团队用日语联络；应届生可。",
-"requirements": [
-{
-"label": "日语能力（原文 mandatory）",
-"preferred": false
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00"
-},
-{
-"url": "https://my.jobstreet.com/job/95547704",
-"source": "JobStreet",
-"title": "Expression of Interest - Japanese & Korean Speaker - WPP SSC MY",
-"company": "WPP Business Services",
-"location": "Mutiara Damansara, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM4,500–RM6,500 / 月",
-"summary": "WPP 共享服务中心的日／韩语人才库登记（之后有空缺再联系），不是单一职位。",
-"requirements": [
-{
-"label": "日语流利（JLPT N1/N2 优先）或韩语流利",
-"preferred": false
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00"
-},
-{
 "url": "https://my.jobstreet.com/job/95601742",
 "source": "JobStreet",
 "title": "Troubleshooting Agent (Community Manager) – JP Speaker",
@@ -2002,32 +1898,6 @@
 "batch": "2026-11-23T01:30:00+08:00"
 },
 {
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-accenture-malaysia-job-order-to-cash-ops-analyst-japanese-speaking",
-"source": "Hiredly",
-"title": "Order-To-Cash Ops Analyst (Japanese Speaking)",
-"company": "Accenture",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-10-27",
-"salary": "",
-"summary": "订单到收款流程运营，管理 SLA 和客户满意度。",
-"requirements": [
-{
-"label": "日语（职称写明）",
-"preferred": false
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00"
-},
-{
 "url": "https://my.hiredly.com/jobs/jobs-malaysia-accenture-malaysia-job-sales-operations-support-japanese-speaking-0",
 "source": "Hiredly",
 "title": "Sales Operations Support - Japanese Speaking",
@@ -2561,372 +2431,6 @@
 "firstSeen": "2026-11-23",
 "batch": "2026-11-23T01:30:00+08:00",
 "commission": "有销售佣金（另有勤工奖、花红）",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95489004",
-"source": "JobStreet",
-"title": "Sales Representative (Frozen Seafood)",
-"company": "Asia Aquaculture (M)",
-"location": "Setapak, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-27",
-"salary": "RM4,000–RM6,000 / 月",
-"summary": "冷冻海鲜销售，开发餐饮和批发客户。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 奖金 + 佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95489763",
-"source": "JobStreet",
-"title": "SALES EXECUTIVE",
-"company": "V.A.B. Industries",
-"location": "Kajang, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-27",
-"salary": "RM3,400–RM5,000 / 月",
-"summary": "工业产品销售，五天工作；应届生可。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "月薪 + 销售佣金 + 车贴",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95499012",
-"source": "JobStreet",
-"title": "Sales Executive (Luxury Watches)",
-"company": "Swiss Connection Watches",
-"location": "KLCC, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-27",
-"salary": "RM4,000–RM6,000 / 月",
-"summary": "名表展厅销售，长期客户关系。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "会普通话",
-"preferred": true,
-"key": "mandarin"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 每笔佣金 + 年度奖金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95512793",
-"source": "JobStreet",
-"title": "Sales Executive",
-"company": "All About Gifts",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM6,000–RM9,000 / 月",
-"summary": "企业礼品和定制宣传品 B2B 销售，能学开发企业客户。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "B2B 销售经验",
-"preferred": true,
-"key": "b2b"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 佣金不封顶（称月入 RM6,000–12,000+）",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95525925",
-"source": "JobStreet",
-"title": "Sales Executive",
-"company": "SmartHire by SEEK（客户 Chong Lek Engineering）",
-"location": "Shah Alam, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM4,000–RM5,000 / 月",
-"summary": "工程公司销售。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "高底薪 + 奖励 + 佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95526975",
-"source": "JobStreet",
-"title": "Sales Executive",
-"company": "Best Parts Trading",
-"location": "Kota Damansara, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM5,500 / 月",
-"summary": "汽车零件 B2B 销售。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 奖励 + 佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95527014",
-"source": "JobStreet",
-"title": "Corporate Sales Executive – Professional Training",
-"company": "Semarak Solutions",
-"location": "KLCC, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM3,500–RM5,000 / 月",
-"summary": "能源与专业培训课程卖给企业客户。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "B2B 销售经验",
-"preferred": true,
-"key": "b2b"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 销售佣金 + 绩效奖金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95539090",
-"source": "JobStreet",
-"title": "Client Engagement Executive, Puchong",
-"company": "HSBC Bank Malaysia",
-"location": "Puchong, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "",
-"summary": "汇丰分行客户经营，推介理财产品；大专／应届可，轮班。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "能用马来语沟通",
-"preferred": false,
-"key": "malay"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "佣金和薪酬配套（原文 attractive commissions）",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95542209",
-"source": "JobStreet",
-"title": "Sales Representative Executive/ Product Specialist Executive",
-"company": "OMX Nutrition (Pro Health Medics)",
-"location": "Subang Jaya, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM4,000–RM6,000 / 月",
-"summary": "进口保健品销售给药房和诊所。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "愿意出差／外勤",
-"preferred": false,
-"key": "travel"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 销售佣金 + 收款佣金，不封顶",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95543092",
-"source": "JobStreet",
-"title": "Airport Retail Consultant – Duty-Free Wines & Spirits",
-"company": "Core Culture International",
-"location": "KLIA, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM3,000–RM4,000 / 月",
-"summary": "机场免税店洋酒品牌顾问，含周末。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 每月销售佣金 + 个人奖励",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95545450",
-"source": "JobStreet",
-"title": "Sales & Business Development Executive",
-"company": "Mnb Studios",
-"location": "Puchong, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM3,500–RM5,000 / 月",
-"summary": "开发新客户、参加业界活动。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 销售佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95548122",
-"source": "JobStreet",
-"title": "INDOOR SALES EXECUTIVE",
-"company": "Ferco Seating Systems (M)",
-"location": "Shah Alam, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM3,300–RM3,800 / 月",
-"summary": "办公座椅内勤销售，2 年经验。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "有销售佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95551099",
-"source": "JobStreet",
-"title": "Sales Executive",
-"company": "Cari Makan 揾到食",
-"location": "Sri Petaling, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM3,800–RM5,000 / 月",
-"summary": "向餐厅卖社媒营销服务（B2B），有续约收入。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "会普通话",
-"preferred": true,
-"key": "mandarin"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 佣金 + 续约奖励",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95553926",
-"source": "JobStreet",
-"title": "Executive - Sales (Building Materials)",
-"company": "Sunway Marketing",
-"location": "Bandar Sunway, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "",
-"summary": "建材销售，应届生可。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "佣金不封顶（原文 uncapped commission）",
 "commissionType": "yes"
 },
 {
@@ -5084,30 +4588,6 @@
 "commissionType": "yes"
 },
 {
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-nexea-venture-capital-angel-investment-network-job-business-development-executive-7",
-"source": "Hiredly",
-"title": "Business Development Executive",
-"company": "NEXEA Venture Capital & Angel Investment Network",
-"location": "Subang Jaya, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-29",
-"salary": "",
-"summary": "为企业家课程招募创办人（外联、筛选），混合办公。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-23",
-"batch": "2026-11-23T01:30:00+08:00",
-"commission": "底薪 + 佣金",
-"commissionType": "yes"
-},
-{
 "url": "https://malaysia.indeed.com/viewjob?jk=8b49d7ce748379be",
 "source": "Indeed",
 "title": "SALES EXECUTIVE (KL AREA)",
@@ -6682,459 +6162,6 @@
 "batch": "2026-11-19T21:30:00+08:00"
 },
 {
-"url": "https://malaysia.indeed.com/viewjob?jk=21d63bf38c1b2155",
-"source": "Indeed",
-"title": "Sales Executive",
-"company": "New YSB Signature Design Sdn Bhd",
-"location": "Taman OUG, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "从 RM3,200 / 月",
-"summary": "销售清真认证滤水系统和防水产品（住宅／商业）。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "底薪 + 每单佣金 + 交通／电话津贴",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=9ab42c152cc082ed",
-"source": "Indeed",
-"title": "Inside Sales Engineer",
-"company": "SOLS Energy Sdn. Bhd.",
-"location": "Sungai Besi, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "energy",
-"postedAt": "",
-"salary": "RM3,500–RM4,000 / 月",
-"summary": "太阳能公司内勤销售工程师：跟进名单、报价、促成太阳能安装。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "太阳能 PV 知识",
-"preferred": true,
-"key": "solar"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "薪酬 + 佣金方案",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=9802ffe6d153da16",
-"source": "Indeed",
-"title": "Sales & Marketing Executive",
-"company": "WB Refrigeration Sdn Bhd",
-"location": "Jalan Ipoh, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "RM3,600–RM5,000 / 月",
-"summary": "冷库制造和维修公司的 B2B 销售，应届生可。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "有自己的交通工具",
-"preferred": false,
-"key": "vehicle"
-},
-{
-"label": "愿意出差／外勤",
-"preferred": false,
-"key": "travel"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "底薪 + 佣金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=ef026a864010ff47",
-"source": "Indeed",
-"title": "Online Sales (Social Media)",
-"company": "AFYAA Setapak Official",
-"location": "Setapak, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "最高 RM4,000 / 月",
-"summary": "WhatsApp／社媒客户跟进成交，可学直播。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "底薪 + 佣金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=257960eacf651d67",
-"source": "Indeed",
-"title": "Sales Executive (RM3,500 - RM7,500)",
-"company": "Capedge Consulting",
-"location": "Petaling Jaya（远程）",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "从 RM4,000 / 月",
-"summary": "顾问公司销售，应届生和有经验者都可，有培训和带教。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "薪资 + 佣金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=427c675021898325",
-"source": "Indeed",
-"title": "Sales Manager",
-"company": "Painthero Services",
-"location": "Kajang, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "RM5,000–RM5,800 / 月",
-"summary": "油漆工程公司销售兼项目经理，带销售团队。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "驾照和交通工具",
-"preferred": false,
-"key": "vehicle"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "销售佣金 + 绩效奖金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=795b0cddc54dc5ce",
-"source": "Indeed",
-"title": "Senior Sales Executive (Pump Industry)",
-"company": "Fluid Prowess Sdn Bhd",
-"location": "Shah Alam, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "RM8,000–RM12,000 / 月",
-"summary": "水泵行业资深 B2B 销售，可带团队。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "水泵／工业销售经验",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "薪资 + 佣金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=9d653c89f07ebe17",
-"source": "Indeed",
-"title": "Business Development Executive",
-"company": "Sun Inns Hotel",
-"location": "Shah Alam, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "RM4,000–RM5,000 / 月",
-"summary": "酒店业务开发：开拓企业客户和合作。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "绩效佣金 + 奖励",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=c493bb4d762b7843",
-"source": "Indeed",
-"title": "Senior Design Consultant (Commercial Interior Design & Build)",
-"company": "Homlux Interior Furnishing Sdn Bhd",
-"location": "Ara Damansara, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "最高 RM10,000 / 月",
-"summary": "商业室内设计与施工的设计顾问，见客户、提案成交。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "薪资 + 佣金和奖励",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=ac4cbe2300fdce8c",
-"source": "Indeed",
-"title": "Sales Consultant – Electrical & Furniture",
-"company": "Everybody Electrical Sdn Bhd",
-"location": "Kota Damansara, Petaling Jaya",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "RM3,500–RM6,000 / 月（含佣金）",
-"summary": "电器和家具门店销售。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "含佣金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=ba59ce45d252895a",
-"source": "Indeed",
-"title": "SALES EXECUTIVE",
-"company": "Sanggul Event Management Sdn Bhd",
-"location": "Kajang, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"salary": "RM1,700–RM2,500 / 月",
-"summary": "活动公司销售，维护新旧客户，应届生可。",
-"requirements": [
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"commission": "佣金（Indeed 列 Commission pay）+ 绩效奖金",
-"commissionType": "yes",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=079a805b4af65567",
-"source": "Indeed",
-"title": "Customer Service (Native Korean / Native Japanese)",
-"company": "Wind Company",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"salary": "RM7,000–RM9,500 / 月",
-"summary": "客服：处理客户询问、维护记录，需要时推荐产品。要轮班。",
-"requirements": [
-{
-"label": "日语或韩语母语",
-"preferred": false
-},
-{
-"label": "英语 B2",
-"preferred": false,
-"key": "english"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=a64acb8c8243d80a",
-"source": "Indeed",
-"title": "Training Supervisor / Team Lead (Native Japanese / Native Korean)",
-"company": "Wind Company",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"salary": "RM9,000–RM12,000 / 月",
-"summary": "日／韩语礼宾级电话客服团队的培训主管：带教、质检、处理升级个案。",
-"requirements": [
-{
-"label": "日语或韩语母语",
-"preferred": false
-},
-{
-"label": "团队管理经验",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=238c568bb59cc858",
-"source": "Indeed",
-"title": "Japanese speaker Team Lead- AV Escalation Support",
-"company": "MindPec Solutions（猎头）",
-"location": "KL Sentral, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"salary": "RM11,000–RM12,000 / 月",
-"summary": "日语客服团队组长：带团队、处理难度高的升级个案、管理 KPI。入职 2027-01-25。",
-"requirements": [
-{
-"label": "日语母语",
-"preferred": false
-},
-{
-"label": "英语 B1+",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "1–2 年组长经验",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=b3124eab087aed33",
-"source": "Indeed",
-"title": "Japanese speaker GAMING SITE Customer Support",
-"company": "MindPec Solutions（猎头）",
-"location": "NU Sentral, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"salary": "RM8,500–RM9,000 / 月",
-"summary": "游戏项目日语客服：邮件和讯息工单，两班制含周末。",
-"requirements": [
-{
-"label": "日语母语（读写）",
-"preferred": false
-},
-{
-"label": "英语 A2–B1",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "1 年客服经验或学士",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=052fec818eb97b29",
-"source": "Indeed",
-"title": "Luxury Goods Valuer (Japanese Speaker)",
-"company": "Eco Ring Malaysia Sdn Bhd",
-"location": "Bukit Bintang, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"salary": "RM4,200–RM5,700 / 月",
-"summary": "日本二手奢侈品公司的鉴定估价员，可升店长。试用期 RM4,000。",
-"requirements": [
-{
-"label": "至少 JLPT N3，能和日本经理沟通",
-"preferred": false,
-"key": "jlptn3"
-}
-],
-"firstSeen": "2026-11-19",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"batch": "2026-11-19T21:30:00+08:00"
-},
-{
 "url": "https://malaysia.indeed.com/viewjob?jk=7f39e489a9e5aaf4",
 "source": "Indeed",
 "title": "Car Sales Advisor",
@@ -7158,164 +6185,6 @@
 "salary": "RM4,000–RM4,500 / 月",
 "commission": "底薪 + 销售佣金 + 绩效奖励",
 "commissionType": "yes"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=178bc16f23273009",
-"source": "Indeed",
-"title": "Sales Consultant",
-"company": "MX Group",
-"location": "Cyberjaya, Selangor（可混合办公）",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"summary": "金融服务产品顾问销售，有培训和导师。同公司另有 Takaful 顾问帖。",
-"requirements": [
-{
-"label": "Diploma 或以上",
-"preferred": false
-},
-{
-"label": "欢迎应届毕业生",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"salary": "RM4,500–RM7,000 / 月",
-"commission": "有奖励及佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=eea1e0f36415ca2f",
-"source": "Indeed",
-"title": "Car Sales Advisor - Nissan Puchong",
-"company": "Edaran Tan Chong Motor Sdn Bhd",
-"location": "Puchong／Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"summary": "Nissan 汽车销售，参加路演和新车发布。注意：全职但为合约制。Klang、Glenmarie 分行也在招。",
-"requirements": [
-{
-"label": "有效汽车驾照",
-"preferred": false,
-"key": "drive"
-},
-{
-"label": "SPM 或以上",
-"preferred": false
-},
-{
-"label": "汽车销售经验",
-"preferred": true
-},
-{
-"label": "可使用自己的交通工具",
-"preferred": true,
-"key": "vehicle"
-}
-],
-"firstSeen": "2026-11-19",
-"salary": "RM3,500–RM5,000 / 月",
-"commission": "底薪 + 高佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=e8a4978e534be3e4",
-"source": "Indeed",
-"title": "Sales Representative - Skincare Products (Basic + Commission)",
-"company": "CARELIKA MALAYSIA SDN BHD",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"postedAt": "",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"summary": "欧洲护肤品牌，向美容院、Spa 和零售商推销，开发新客户。周一至五上班。",
-"requirements": [
-{
-"label": "商业、营销或相关 Diploma／学位",
-"preferred": false,
-"key": "diploma"
-}
-],
-"firstSeen": "2026-11-19",
-"salary": "RM4,000–RM6,000 / 月",
-"commission": "底薪 + 佣金",
-"commissionType": "yes"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=6e9982d12d6d4ad7",
-"source": "Indeed",
-"title": "Japanese-Speaking Customer Service Executive",
-"company": "TPE Resource Solutions",
-"location": "Cyberjaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"summary": "日语客服：电话、邮件、聊天处理询问和投诉。轮班 7am–10:30pm，没有夜班。",
-"requirements": [
-{
-"label": "日语母语级（原文写 Native Japanese speaker）",
-"preferred": false
-},
-{
-"label": "英语 B2 程度",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "Diploma 或学士",
-"preferred": false
-},
-{
-"label": "至少 6 个月客服经验（应届也可）",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-19",
-"salary": "RM8,000–RM9,500 / 月"
-},
-{
-"url": "https://malaysia.indeed.com/viewjob?jk=8f0ddfcff3d216c0",
-"source": "Indeed",
-"title": "Assistant Manager, Business Strategy & Planning - Japanese Speaker",
-"company": "Nextpert Talent",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "",
-"datePending": true,
-"checkedAt": "2026-11-19",
-"summary": "定价、产品开发和营销活动规划，跨部门协调。",
-"requirements": [
-{
-"label": "JLPT N2／N3（标题写明）",
-"preferred": false,
-"key": "jlptn3"
-},
-{
-"label": "学士学位",
-"preferred": false,
-"key": "bachelor"
-},
-{
-"label": "3–5 年汽车、租赁、金融或产品开发相关经验",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-19",
-"salary": "RM6,000–RM7,600 / 月"
 },
 {
 "source": "JobStreet",
@@ -11657,564 +10526,1780 @@
 "commissionType": "yes"
 },
 {
+"url": "https://my.jobstreet.com/job/95969796",
+"source": "JobStreet",
+"title": "Sales Advisor",
+"company": "DC AUTOMOBILE SALES",
+"location": "Selangor",
 "region": "selangor",
 "role": "sales",
 "sector": "other",
-"url": "https://my.jobstreet.com/job/95566524",
-"source": "JobStreet",
-"title": "Sales Executive",
-"company": "Nu Vending Sdn Bhd",
-"location": "Kajang, Selangor（混合办公）",
-"postedAt": "2026-10-29",
-"summary": "寻找自动售货机摆放点并管理地点，完成销售及签约文件，参与路演展会。",
-"requirements": [
-{
-"label": "可使用自己的交通工具",
-"preferred": false,
-"key": "vehicle"
-},
-{
-"label": "愿意拜访客户与勘察现场",
-"preferred": false,
-"key": "travel"
-},
-{
-"label": "沟通能力强、能独立工作",
-"preferred": false
-},
-{
-"label": "欢迎应届毕业生",
-"preferred": true
-}
-],
-"salary": "RM5,000–RM7,500 / 月",
-"commission": "薪资范围按底薪 + 佣金计算；称最高可赚 RM20,000／月",
+"postedAt": "2026-11-28",
+"salary": "",
+"commission": "底薪 + 佣金（原文 gaji pokok dan komisen yang menarik (RM 10,000+)）",
 "commissionType": "yes",
-"firstSeen": "2026-11-19"
+"summary": "汽车（auto）销售顾问，接待到店和线上客户、安排试驾，一对一销售培训。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
+"url": "https://my.jobstreet.com/job/95969813",
+"source": "JobStreet",
+"title": "Salesman / Jurujual",
+"company": "BATU CAVES",
+"location": "Batu Caves, Selangor",
 "region": "selangor",
 "role": "sales",
 "sector": "other",
-"url": "https://my.jobstreet.com/job/95579020",
-"source": "JobStreet",
-"title": "Sales Executive",
-"company": "Oriental Fortune Trading Malaysia Sdn Bhd",
-"location": "Petaling Jaya, Selangor",
-"postedAt": "2026-10-29",
-"summary": "管理客户账户、开发经销商渠道、跟进销售与欠款。",
-"requirements": [
-{
-"label": "SPM 或同等学历",
-"preferred": false
-},
-{
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-},
-{
-"label": "沟通与谈判能力良好",
-"preferred": false
-},
-{
-"label": "有自己的车并愿意在区域内出差",
-"preferred": false,
-"key": "vehicle"
-}
-],
-"salary": "RM3,500–RM5,000 / 月",
-"commission": "底薪 + 佣金 + 车贴及其他津贴",
+"postedAt": "2026-11-28",
+"salary": "",
+"commission": "底薪 + 佣金（原文 GAJI POKOK + KOMISEN + BONUS AKHIR TAHUN）",
 "commissionType": "yes",
-"firstSeen": "2026-11-19"
+"summary": "销售员（Batu Caves），无经验可。原帖写有培训／指导。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
+"url": "https://my.jobstreet.com/job/95996071",
+"source": "JobStreet",
+"title": "Recon Car Sales Executive / 日本进口二手车销售顾问",
+"company": "Glenmarie",
+"location": "Shah Alam, Selangor",
 "region": "selangor",
 "role": "sales",
 "sector": "other",
-"url": "https://my.jobstreet.com/job/95582631",
-"source": "JobStreet",
-"title": "Sales Designer Consultant",
-"company": "Avante Design (M) Sdn Bhd",
-"location": "Petaling Jaya, Selangor",
-"postedAt": "2026-10-29",
-"summary": "家具展厅销售顾问：接待客户、量尺寸、做家具方案并跟进交货。周末须上班。",
-"requirements": [
-{
-"label": "SPM 或以上学历",
-"preferred": false
-},
-{
-"label": "1 年以上家具／室内／家居零售销售经验",
-"preferred": true,
-"key": "retail"
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-},
-{
-"label": "周六日须上班",
-"preferred": false
-}
-],
-"salary": "RM4,000–RM6,000 / 月",
-"basic": "RM4,000–RM6,000",
-"commission": "3% 销售佣金，过往表现可达 RM15,000",
+"postedAt": "2026-11-29",
+"salary": "",
+"commission": "底薪 RM1,700 + 佣金，收入无上限（原文 Attractive Sales Commission；收入无上限）",
 "commissionType": "yes",
-"firstSeen": "2026-11-19"
+"summary": "日本进口二手车（auto recon）销售顾问。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
-"url": "https://my.jobstreet.com/job/95580290",
+"url": "https://my.jobstreet.com/job/96118578",
 "source": "JobStreet",
-"title": "Travel Sales Consultant (Mandarin-Speaking)",
-"company": "Travelog Holidays Sdn Bhd",
-"location": "Petaling Jaya, Selangor",
+"title": "Sales Executive (KL/Selangor)",
+"company": "Penerbitan Pelangi Sdn Bhd",
+"location": "Selangor",
 "region": "selangor",
 "role": "sales",
 "sector": "other",
-"postedAt": "2026-10-29",
-"salary": "RM5,000–RM7,500 / 月",
-"summary": "旅游配套电话销售。",
-"requirements": [
-{
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-},
-{
-"label": "Diploma 或学位",
-"preferred": false,
-"key": "diploma"
-},
-{
-"label": "欢迎应届毕业生",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"commission": "总收入含佣金和奖励 RM5,000–7,500+",
-"commissionType": "yes"
-},
-{
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"url": "https://my.jobstreet.com/job/95535921",
-"source": "JobStreet",
-"title": "Indoor Sales Consultant",
-"company": "Steel Recon Industries Sdn. Bhd.",
-"location": "Subang Jaya, Selangor",
-"postedAt": "2026-10-28",
-"summary": "内勤销售：服务现有客户、激活旧客户、推广新产品并跟进收款。",
-"requirements": [
-{
-"label": "1–2 年相关经验",
-"preferred": true
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "能用马来语沟通",
-"preferred": false,
-"key": "malay"
-},
-{
-"label": "会普通话或当地其他方言",
-"preferred": true,
-"key": "mandarin"
-},
-{
-"label": "熟悉 Microsoft Excel",
-"preferred": false
-},
-{
-"label": "欢迎应届毕业生",
-"preferred": true
-}
-],
-"salary": "RM2,700–RM3,300 / 月",
-"commission": "销售佣金计划",
+"postedAt": "2026-11-26",
+"salary": "RM4,000–RM6,000 / 月（底薪 + 佣金）",
+"commission": "底薪 + 佣金（原文 Monthly Salary ( Basic + Commission) 4000-6000）",
 "commissionType": "yes",
-"firstSeen": "2026-11-19"
-},
-{
-"url": "https://my.jobstreet.com/job/95531390",
-"source": "JobStreet",
-"title": "Sales Associate (Native Japanese)",
-"company": "Accord Innovations（Concentrix）",
-"location": "Kuala Lumpur Sentral",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM10,000–RM10,800 / 月",
-"summary": "数码广告内勤销售：联系日本广告主，推荐广告方案。",
+"summary": "教育出版社销售，负责指定区域，不用回总部。原帖写有培训／指导。",
 "requirements": [
 {
-"label": "日语母语级",
-"preferred": false
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "至少 1 年销售或相关经验",
+"label": "会华语",
 "preferred": false
 }
 ],
-"firstSeen": "2026-11-19"
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
-"url": "https://my.jobstreet.com/job/95550709",
+"url": "https://my.jobstreet.com/job/96126397",
 "source": "JobStreet",
-"title": "Business Development Executive",
-"company": "CM Supreme Ceramics (M) Sdn Bhd",
-"location": "Kepong, Kuala Lumpur",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM3,500–RM5,000 / 月",
-"summary": "瓷砖与建材销售，欢迎应届生，有晋升主管机会。",
-"requirements": [
-{
-"label": "能用马来语沟通",
-"preferred": false,
-"key": "malay"
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "会普通话或当地其他方言",
-"preferred": true,
-"key": "mandarin"
-},
-{
-"label": "有效汽车驾照",
-"preferred": false,
-"key": "drive"
-},
-{
-"label": "欢迎应届毕业生",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"commission": "每月开单额 0.75% 佣金 + 津贴",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95538991",
-"source": "JobStreet",
-"title": "Senior Sales Executive (Remote in Malaysia)",
-"company": "Zoomlion Heavy Industry (Malaysia)",
-"location": "Kuala Lumpur（远程）",
-"region": "kl",
-"role": "sales",
-"sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM3,800–RM5,700 / 月",
-"summary": "重型机械销售，负责东海岸区域。",
-"requirements": [
-{
-"label": "重型机械或建筑业销售经验",
-"preferred": false
-},
-{
-"label": "可使用自己的交通工具",
-"preferred": false,
-"key": "vehicle"
-},
-{
-"label": "有效汽车驾照",
-"preferred": false,
-"key": "drive"
-}
-],
-"firstSeen": "2026-11-19",
-"commission": "高佣金 + 车贴、油卡",
-"commissionType": "yes"
-},
-{
-"url": "https://my.jobstreet.com/job/95548972",
-"source": "JobStreet",
-"title": "Call Sales Executive (Digital / Outbound)",
-"company": "BELLS Academy Sdn Bhd",
+"title": "Senior Sales Manager",
+"company": "MyBiz Solutions Sdn Bhd",
 "location": "Kuala Lumpur",
 "region": "kl",
 "role": "sales",
 "sector": "other",
-"postedAt": "2026-10-28",
-"salary": "RM5,000–RM7,000 / 月",
-"summary": "外拨电话销售课程。",
-"requirements": [
-{
-"label": "至少 1 年销售或电话销售经验",
-"preferred": false,
-"key": "sales"
-}
-],
-"firstSeen": "2026-11-19",
-"commission": "底薪 RM5,000–7,000 + 佣金 RM2,000–3,000",
-"basic": "RM5,000–RM7,000",
-"commissionType": "yes"
-},
-{
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-felco-medical-supplies-sdn-bhd-job-hospital-sales-representative",
-"source": "Hiredly",
-"title": "Hospital Sales Representative",
-"company": "Felco Medical Supplies Sdn Bhd",
-"location": "Shah Alam, Selangor",
-"postedAt": "2026-10-27",
-"summary": "负责区域内医院客户的医疗耗材销售。",
-"commission": "每月按收款计算的销售佣金",
+"postedAt": "2026-11-26",
+"salary": "RM6,000–RM8,000 / 月",
+"commission": "有佣金（原文 Strong commission structure and KPI-based incentives，OTE 最高 RM12,000）",
 "commissionType": "yes",
-"requirements": [
-{
-"label": "可使用自己的交通工具",
-"preferred": false,
-"key": "vehicle"
+"summary": "SaaS 软件销售经理，开发企业客户、经常性收入。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
-"label": "愿意拜访客户与勘察现场",
-"preferred": false,
-"key": "travel"
-}
-],
-"salary": "RM3,000–RM6,000 / 月",
-"firstSeen": "2026-11-19"
-},
-{
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"url": "https://my.jobstreet.com/job/95519291",
-"source": "JobStreet",
-"title": "Sales Executive／营销专员",
-"company": "CTS INTERNATIONAL LOGISTICS MALAYSIA SDN.BHD.",
-"location": "Subang Jaya, Selangor",
-"postedAt": "2026-10-27",
-"summary": "开发本地工厂与进出口客户的海空运货代业务，报价谈判、跟单及回款。",
-"requirements": [
-{
-"label": "Diploma 或以上学历",
-"preferred": false
-},
-{
-"label": "1–2 年货代／物流销售经验",
-"preferred": false
-},
-{
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "能用马来语沟通",
-"preferred": false,
-"key": "malay"
-},
-{
-"label": "会用 MS Office、Excel",
-"preferred": false
-}
-],
-"salary": "RM3,000–RM4,500 / 月",
-"commission": "底薪 + 销售提成（面议）",
-"commissionType": "yes",
-"firstSeen": "2026-11-19"
-},
-{
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"url": "https://my.jobstreet.com/job/95530495",
+"url": "https://my.jobstreet.com/job/96127242",
 "source": "JobStreet",
 "title": "Sales Executive",
-"company": "Carte Kitchen Sdn Bhd",
-"location": "Cheras, Selangor",
-"postedAt": "2026-10-27",
-"summary": "厨柜／木工展厅销售，为客户咨询报价、成交，并跟进现场施工。70% 展厅、30% 外勤。",
+"company": "Cabin Studio Sdn Bhd",
+"location": "Puchong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM6,000–RM8,000 / 月",
+"commission": "高佣金，收入无上限（原文 High commission structure | Unlimited earning potential）",
+"commissionType": "yes",
+"summary": "销售执行（Cabin Studio）。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96129559",
+"source": "JobStreet",
+"title": "Marketing & Sales Executive",
+"company": "Prestigious Legacy Construction",
+"location": "Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM2,000–RM3,000 / 月",
+"commission": "可选：底薪 + 佣金，或纯佣金（原文 Option 1 - Basic salary + Commission / Option 2 - Full commission；Unlimited sales commission）",
+"commissionType": "yes",
+"summary": "建筑公司的营销／销售。原帖写有培训／指导。佣金不封顶。",
 "requirements": [
 {
-"label": "可使用自己的交通工具",
-"preferred": false,
-"key": "vehicle"
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
-"label": "有丰富销售经验",
-"preferred": true
-},
+"url": "https://my.jobstreet.com/job/96129839",
+"source": "JobStreet",
+"title": "销售员 SALES EXECUTIVE (欢迎应届毕业生）",
+"company": "Monzone Manufacturing Sdn Bhd",
+"location": "Shah Alam, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,500–RM5,000 / 月",
+"commission": "底薪 + 高佣金 + 利润分成（原文 High Commission, Margin Sharing Scheme）",
+"commissionType": "yes",
+"summary": "制造业销售，欢迎应届毕业生，有车贴。原帖写有培训／指导。",
+"requirements": [
 {
-"label": "会用 Excel 和 Zoom",
+"label": "自备交通／车",
 "preferred": false
 },
 {
-"label": "对室内设计和家具有兴趣",
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96130408",
+"source": "JobStreet",
+"title": "Sales Executive",
+"company": "NLC General Pest Control Sdn Bhd",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "有佣金（原文 Commission, Quarterly & Yearly Sales Incentive）",
+"commissionType": "yes",
+"summary": "害虫防治服务销售。原帖写有培训／指导。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96131812",
+"source": "JobStreet",
+"title": "Sales executive",
+"company": "J & J International Eyewear Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "高佣金，上不封顶（原文 High commission rates with uncapped income）",
+"commissionType": "yes",
+"summary": "眼镜批发销售，开发批发客户。原帖写有培训／指导。佣金不封顶。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+},
+{
+"label": "B2B 销售经验",
+"key": "b2b",
 "preferred": true
 }
 ],
-"salary": "RM4,000–RM6,000 / 月",
-"commission": "月收入 RM4,000–RM10,000+（底薪 + 佣金 + 绩效奖金）",
-"commissionType": "yes",
-"firstSeen": "2026-11-19"
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
-"url": "https://my.jobstreet.com/job/95512900",
+"url": "https://my.jobstreet.com/job/96132767",
 "source": "JobStreet",
-"title": "Telesales Executive",
-"company": "Top United Pacific Group",
+"title": "Sales Executive",
+"company": "New HG Tyre Marketing Sdn Bhd",
+"location": "Kapar, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,000–RM4,500 / 月",
+"commission": "底薪 + 佣金（原文 Attractive sales commission & incentives scheme）",
+"commissionType": "yes",
+"summary": "轮胎批发销售。原帖写有培训／指导。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96132830",
+"source": "JobStreet",
+"title": "Graduate Management Trainee (Fresh Graduates Welcome | High Salary )",
+"company": "TARGET MEDIA SDN. BHD.",
+"location": "Kuala Lumpur City Centre, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "BD／媒体销售佣金不封顶（原文 No cap on commission for Business Development & Media Sales roles）",
+"commissionType": "yes",
+"summary": "媒体广告（media & advertising）管理培训生，BD／媒体销售方向。原帖写有培训／指导。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96133071",
+"source": "JobStreet",
+"title": "Sales Executive (Commercial)",
+"company": "GENIUS COOLING TOWERS GLOBAL SDN BHD",
+"location": "Puchong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,500–RM5,000 / 月",
+"commission": "有佣金（原文 Commission based）",
+"commissionType": "yes",
+"summary": "冷却塔商业销售，要机械相关文凭／学位，全马出差。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96135434",
+"source": "JobStreet",
+"title": "Sales Executive",
+"company": "T.E.M. ENGINEERING GROUP SDN BHD",
+"location": "Puchong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM6,000–RM8,000 / 月",
+"commission": "底薪 + 佣金不封顶（原文 commission scheme with uncapped earning potential）",
+"commissionType": "yes",
+"summary": "工程产品销售（T.E.M. Engineering）。原帖写有培训／指导。佣金不封顶。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96136358",
+"source": "JobStreet",
+"title": "Beauty Trainee ( Setia City Mall )",
+"company": "Emax Beauté International Sdn Bhd",
+"location": "Shah Alam, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM1,700–RM2,500 / 月",
+"commission": "底薪 + 佣金（原文 basic salary, plus commissions and incentives）",
+"commissionType": "yes",
+"summary": "美容院（retail／outlet）培训生，可考 SKM 证书。原帖写有培训／指导。同公司另有 4 则同类帖（不同分店）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96137125",
+"source": "JobStreet",
+"title": "Junior Entrepreneurship (Sales & Marketing + Mentorship Provided+ Fresh Grad)",
+"company": "NX Dimension Sdn Bhd",
+"location": "Puchong Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM2,900–RM4,200 / 月",
+"commission": "佣金不封顶（原文 Uncapped commission opportunities）",
+"commissionType": "yes",
+"summary": "销售与营销初级职位，提供 mentor 指导，欢迎应届毕业生。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96137267",
+"source": "JobStreet",
+"title": "Sales Executive",
+"company": "Tehmag Foods Corporation Sdn Bhd",
+"location": "Shah Alam, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,500–RM4,500 / 月",
+"commission": "底薪 + 佣金不封顶（原文 High Base Salary + Unlimited Commission）",
+"commissionType": "yes",
+"summary": "食品公司销售，每周 5 天。原帖写有培训／指导。佣金不封顶。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96137709",
+"source": "JobStreet",
+"title": "Sales Specialist (SaaS Subscriptions)",
+"company": "Asian Business Software Solutions Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,000–RM4,500 / 月",
+"commission": "有佣金（原文 Commission, Bonus）",
+"commissionType": "yes",
+"summary": "SaaS 订阅软件销售（ABSS）。",
+"requirements": [
+{
+"label": "B2B 销售经验",
+"key": "b2b",
+"preferred": true
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96140223",
+"source": "JobStreet",
+"title": "Wealth Advisor",
+"company": "Apex Securities Berhad",
 "location": "Bangsar South, Kuala Lumpur",
 "region": "kl",
 "role": "sales",
 "sector": "other",
-"postedAt": "2026-10-27",
-"salary": "RM4,000–RM6,000 / 月",
-"summary": "理财产品电话销售，公司提供客户名单。",
-"requirements": [
-{
-"label": "会英语、马来语或华语",
-"preferred": false
-},
-{
-"label": "欢迎应届毕业生",
-"preferred": true
-}
-],
-"firstSeen": "2026-11-19",
-"commission": "底薪 + 津贴 + 无上限佣金",
-"commissionType": "yes"
-},
-{
-"region": "selangor",
-"role": "sales",
-"sector": "other",
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-edu4u-sdn-bhd-job-education-consultant-mandarin-speaker-1",
-"source": "Hiredly",
-"title": "Education Consultant (Mandarin Speaker)",
-"company": "Edu4U Sdn Bhd",
-"location": "Petaling Jaya, Selangor",
-"postedAt": "2026-10-26",
-"summary": "升学顾问，为学生和家长推荐课程与院校。",
-"commission": "年佣金可达 RM35,000",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "底薪 + 佣金（原文 Attractive Salary + Commission Package）",
 "commissionType": "yes",
-"requirements": [
-{
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-}
-],
-"salary": "RM2,800–RM4,000 / 月",
-"firstSeen": "2026-11-19"
+"summary": "证券公司财富顾问（Wealth Advisor）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 },
 {
-"region": "selangor",
+"url": "https://my.jobstreet.com/job/96141255",
+"source": "JobStreet",
+"title": "Telesales Executives (Outbound Sales)",
+"company": "LWA ACADEMY CORPORTATE SDN. BHD.",
+"location": "Kuala Lumpur City Centre, Kuala Lumpur",
+"region": "kl",
 "role": "sales",
 "sector": "other",
-"url": "https://my.jobstreet.com/job/95498613",
+"postedAt": "2026-11-26",
+"salary": "RM2,300–RM3,200 / 月",
+"commission": "底薪 + 佣金（原文 basic salary + sales commission and performance bonuses）",
+"commissionType": "yes",
+"summary": "外呼电话销售（培训课程）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96143312",
 "source": "JobStreet",
 "title": "Sales Executive",
-"company": "JPN INDUSTRIAL TRADING SDN. BHD.",
-"location": "Klang, Selangor（混合办公）",
-"postedAt": "2026-10-26",
-"summary": "机械租赁和销售（发电机、空压机、升降机等），跟进订单、开发新大客户与收款。",
-"requirements": [
-{
-"label": "商业、市场营销、工程或相关 Diploma 或学士",
-"preferred": false,
-"key": "diploma"
-},
-{
-"label": "至少两年销售经验（应届也可）",
-"preferred": true
-},
-{
-"label": "能用英语沟通",
-"preferred": false,
-"key": "english"
-},
-{
-"label": "能用马来语沟通",
-"preferred": false,
-"key": "malay"
-},
-{
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-},
-{
-"label": "可使用自己的交通工具",
-"preferred": false,
-"key": "vehicle"
-},
-{
-"label": "愿意拜访客户与勘察现场",
-"preferred": false,
-"key": "travel"
-}
-],
-"salary": "RM3,000–RM4,500 / 月",
-"commission": "吸引人的佣金及津贴",
-"commissionType": "yes",
-"firstSeen": "2026-11-19"
-},
-{
-"url": "https://my.jobstreet.com/job/95487677",
-"source": "JobStreet",
-"title": "Business Development Executive (Mandarin Speaker)",
-"company": "Lean Giap Enterprise Sdn. Bhd.",
+"company": "Vertex Mastery Sdn Bhd",
 "location": "Kuala Lumpur",
 "region": "kl",
 "role": "sales",
 "sector": "other",
-"postedAt": "2026-10-26",
-"salary": "RM4,500–RM6,000 / 月",
-"summary": "塑料与化工原料业务开发。",
+"postedAt": "2026-11-26",
+"salary": "RM4,000–RM6,000 / 月",
+"commission": "佣金不封顶（原文 performance-based rewards and unlimited commission）",
+"commissionType": "yes",
+"summary": "销售执行（Vertex Mastery）。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96143635",
+"source": "JobStreet",
+"title": "Recruitment Associate - Fast Growing and Rewarding Career | KLCC",
+"company": "HEY ROCKET PTE LTD",
+"location": "Kuala Lumpur City Centre, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,000–RM4,500 / 月",
+"commission": "底薪 + 佣金不封顶（原文 Uncapped commission & attractive bonuses）",
+"commissionType": "yes",
+"summary": "招聘顾问（recruitment，带销售性质），KLCC。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96144440",
+"source": "JobStreet",
+"title": "Corporate Training Sales Executive",
+"company": "Comfori Sdn Bhd",
+"location": "Subang Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM2,000–RM3,000 / 月",
+"commission": "底薪 + 佣金（原文 Basic salary + commission + incentives）",
+"commissionType": "yes",
+"summary": "企业培训课程销售。原帖写有培训／指导。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96144925",
+"source": "JobStreet",
+"title": "SALES EXECUTIVE (MANDRAIN SPEAKER)",
+"company": "UPRIME ADVISORY",
+"location": "Wangsa Maju, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,333–RM5,000 / 月",
+"commission": "有佣金（原文 earning attractive commissions）",
+"commissionType": "yes",
+"summary": "销售执行（会华语），欢迎应届毕业生。原帖写有培训／指导。",
 "requirements": [
 {
-"label": "会普通话或当地其他方言",
-"preferred": false,
-"key": "mandarin"
-},
-{
-"label": "Diploma 或学位",
-"preferred": false,
-"key": "diploma"
-},
-{
-"label": "至少 1 年销售经验",
-"preferred": false,
-"key": "sales"
+"label": "会华语",
+"preferred": false
 }
 ],
-"firstSeen": "2026-11-19",
-"commission": "佣金计划",
-"commissionType": "yes"
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96146718",
+"source": "JobStreet",
+"title": "Sales Representatives",
+"company": "HAYA Global",
+"location": "Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,000–RM4,500 / 月",
+"commission": "底薪 + 佣金（原文 Attractive sales commission and performance incentives）",
+"commissionType": "yes",
+"summary": "销售代表（HAYA Global）。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96146778",
+"source": "JobStreet",
+"title": "Call Center Telemarketer (Basic salary + Unlimited commission)",
+"company": "Telecontinent Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM2,500–RM3,000 / 月",
+"commission": "底薪 + 佣金不封顶（原文 Unlimited commission；含佣金总收入 RM1,000 - RM8,000+）",
+"commissionType": "yes",
+"summary": "电话销售（telemarketer），会华语有 RM300 津贴。原帖写有培训／指导。佣金不封顶。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96147299",
+"source": "JobStreet",
+"title": "Business Development Executive",
+"company": "BEAUTYSQUARE (M) SDN. BHD.",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "个人佣金不设上限（原文 个人 Commission 不设固定上限）",
+"commissionType": "yes",
+"summary": "美容品牌经销商开发（BD），可发展团队。原帖写有培训／指导。个人佣金。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96147848",
+"source": "JobStreet",
+"title": "Sales Executive",
+"company": "SOLAR GRENERGY SDN BHD",
+"location": "Seri Kembangan, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "energy",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "底薪 + 佣金（原文 Attractive Salary + Sales Commission）",
+"commissionType": "yes",
+"summary": "太阳能（solar）销售，Seri Kembangan，提供产品和销售培训。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96148001",
+"source": "JobStreet",
+"title": "Sales / Business Development Manager",
+"company": "Packtica Sdn Bhd",
+"location": "Cheras, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "有佣金（原文 Attractive salary, commission, monthly incentives）",
+"commissionType": "yes",
+"summary": "包装公司销售／业务开发经理。原帖写有培训／指导。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96150182",
+"source": "JobStreet",
+"title": "Senior Retail Sales Assistant (Pavilion Bukit Jalil, KL)",
+"company": "NOVE RETAIL SDN. BHD.",
+"location": "Bukit Jalil, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM2,000–RM2,500 / 月",
+"commission": "底薪 + 团体佣金 + 个人佣金（原文 Basic + Incentive + Group Commission + Personal Commission）",
+"commissionType": "yes",
+"summary": "门店（retail／outlet）高级销售助理（Shokz），Pavilion Bukit Jalil。个人佣金加团体佣金（group commission）。同公司另有 1 则同类帖（Cote & Ciel，KLCC）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96150698",
+"source": "JobStreet",
+"title": "电话销售 Telesales Executive",
+"company": "Yieldson Capital Sdn Bhd",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,000–RM3,000 / 月",
+"commission": "底薪 + 无上限佣金（原文 另加无上限佣金）",
+"commissionType": "yes",
+"summary": "电话销售，Jaya One，公司分配 leads、提供培训和话术。佣金不封顶。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96150760",
+"source": "JobStreet",
+"title": "salesperson",
+"company": "SHEFMON BEAUTY EQUIPMENT ENTERPRISE",
+"location": "Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM3,400–RM5,000 / 月",
+"commission": "高额佣金（原文 attractive commission）",
+"commissionType": "yes",
+"summary": "美容仪器展厅（showroom／retail）销售顾问。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96153804",
+"source": "JobStreet",
+"title": "SALES ASSOCIATE (2 YEAR FIXED TERM CONTRACT)",
+"company": "S P Setia Berhad",
+"location": "Sepang, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "有佣金（原文 rewarding commission structure）",
+"commissionType": "yes",
+"summary": "房地产（property）发展商销售，2 年定期合约。同公司另有 1 则同类帖（Glenmarie）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96158328",
+"source": "JobStreet",
+"title": "Fresh Graduate Sales Executive",
+"company": "SINOVEST INDUSTRIES (M) SDN BHD",
+"location": "Klang, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,500–RM3,500 / 月",
+"commission": "底薪 + 佣金（原文 Basic Salary + Sales Commission，总收入 RM5,000+）",
+"commissionType": "yes",
+"summary": "工业产品销售，欢迎应届毕业生，开发新客户。原帖写有培训／指导。同公司另有 1 则同类帖（Sales Representative）。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96158903",
+"source": "JobStreet",
+"title": "Senior Sales Executive",
+"company": "TSA Industries Sdn Bhd",
+"location": "Balakong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "底薪 + 佣金（原文 Base salary with an attractive commission structure）",
+"commissionType": "yes",
+"summary": "工业产品高级销售，开发新客户。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96159743",
+"source": "JobStreet",
+"title": "Retail Associate | Sun and Sand Sport Pavilion Kuala Lumpur",
+"company": "GMG SEA (MALAYSIA) SDN BHD",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM1,800–RM2,000 / 月",
+"commission": "底薪 + 业绩佣金（原文 base salary + performance commission）",
+"commissionType": "yes",
+"summary": "运动用品门店（retail／outlet）销售。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96160834",
+"source": "JobStreet",
+"title": "Junior HR Consultant / HR Recruiter / Recruitment Consultant",
+"company": "Agensi Pekerjaan The Supreme HR Advisory Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "佣金不封顶（原文 No limit cap on commission and earnings）",
+"commissionType": "yes",
+"summary": "招聘顾问（HR recruitment），有内部培训。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96160973",
+"source": "JobStreet",
+"title": "Junior Sales",
+"company": "WINTOO TECHNOLOGY SDN. BHD.",
+"location": "Puchong Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,500–RM3,500 / 月",
+"commission": "个人业绩佣金（原文 individual sales targets to unlock high performance commissions）",
+"commissionType": "yes",
+"summary": "科技产品初级销售，有产品培训和销售课程。个人佣金。同公司另有 2 则同类帖。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96161628",
+"source": "JobStreet",
+"title": "Financial Consultant",
+"company": "AVEX CREDIT (M) SDN BHD",
+"location": "Bangsar South, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM4,000–RM6,000 / 月",
+"commission": "有佣金（原文 Attractive commission and performance-related incentives）",
+"commissionType": "yes",
+"summary": "信贷公司贷款顾问，周一至五。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96162137",
+"source": "JobStreet",
+"title": "SALES & MARKETING EXECUTIVE",
+"company": "Mestron Engineering Sdn Bhd",
+"location": "Puchong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "底薪 + 津贴 + 佣金（原文 Basic per month + Allowances + Attractive Commission）",
+"commissionType": "yes",
+"summary": "工程公司销售与营销（Mestron）。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96162897",
+"source": "JobStreet",
+"title": "Retail Executive",
+"company": "Yamaha Sonata Music & Art Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,800–RM3,500 / 月",
+"commission": "有佣金（原文 Commission & Student Incentives）",
+"commissionType": "yes",
+"summary": "音乐学校门店（retail）执行员。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96163880",
+"source": "JobStreet",
+"title": "AUTOMATION SOLUTIONS BUSINESS DEVELOPMENT EXECUTIVE",
+"company": "PRESTAR STORAGE SYSTEM SDN BHD",
+"location": "Rawang, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "佣金不封顶（原文 Unlimited Commission）",
+"commissionType": "yes",
+"summary": "自动化仓储方案业务开发。原帖写有培训／指导。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96164327",
+"source": "JobStreet",
+"title": "MEDICAL SALES REPRESENTATIVE",
+"company": "Herbion Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,800–RM4,500 / 月",
+"commission": "达标佣金（原文 excellent commission on target achievement）",
+"commissionType": "yes",
+"summary": "药品医药代表（medical sales）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96164922",
+"source": "JobStreet",
+"title": "Telesales executive (WELCOME FRESH GRADUATE TO APPLY)",
+"company": "TOP UNITED PACIFIC GROUP (PUCHONG)",
+"location": "Puchong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM5,000–RM7,000 / 月",
+"commission": "底薪 + 佣金不封顶（原文 Uncapped commission (income based on performance, no ceiling)）",
+"commissionType": "yes",
+"summary": "电话销售，欢迎应届毕业生。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96167062",
+"source": "JobStreet",
+"title": "Sales Engineer (Weighing Solutions & Calibration)",
+"company": "SmartHire by SEEK",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,500–RM4,800 / 月",
+"commission": "多级佣金（原文 Multi-level attractive commission scheme）",
+"commissionType": "yes",
+"summary": "称重设备与校准的销售工程师。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+},
+{
+"label": "B2B 销售经验",
+"key": "b2b",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96167442",
+"source": "JobStreet",
+"title": "Sales Executive (Interior Design & Renovation)",
+"company": "SmartHire by SEEK",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,700–RM5,500 / 月",
+"commission": "业绩佣金（原文 performance-based commission）",
+"commissionType": "yes",
+"summary": "室内设计与装修（interior）销售，跟进 leads，有产品培训和设计支持。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96167985",
+"source": "JobStreet",
+"title": "360 Recruitment Consultant",
+"company": "AGENSI PEKERJAAN TALENTGO HUNT ASIA (MALAYSIA) SDN. BHD.",
+"location": "Kuala Lumpur City Centre, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM4,500–RM6,000 / 月",
+"commission": "底薪 + 高佣金（原文 base salary plus high commission）",
+"commissionType": "yes",
+"summary": "360 招聘顾问，开发企业客户。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96169223",
+"source": "JobStreet",
+"title": "Mortgage Consultant",
+"company": "Sky Synergy Soultions Sdn Bhd",
+"location": "Happy Garden, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "每单佣金，收入无上限（原文 There’s no “ceiling”；收入无限上限）",
+"commissionType": "yes",
+"summary": "房贷（mortgage）顾问，协助客户申请贷款和 MLTA。佣金不封顶。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96169551",
+"source": "JobStreet",
+"title": "TELEMARKETING (IMMEDIATE HIRING!)",
+"company": "GNW SOLUTIONS SDN. BHD.",
+"location": "Kajang, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,000–RM3,000 / 月",
+"commission": "有佣金（原文 The role offers commission）",
+"commissionType": "yes",
+"summary": "电话营销，含追加销售。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96170007",
+"source": "JobStreet",
+"title": "Sales Consultant",
+"company": "Leica Camera Asia Pacific Pte Ltd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,200–RM4,000 / 月",
+"commission": "底薪 + 佣金（原文 additional commission-based compensation）",
+"commissionType": "yes",
+"summary": "相机品牌门店（retail）销售顾问（Leica），每周 5 天。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96170450",
+"source": "JobStreet",
+"title": "Sales Advisor",
+"company": "KAHARO JEWEL",
+"location": "Shah Alam, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,000–RM3,000 / 月",
+"commission": "底薪 + 佣金（原文 plus attractive commission (negotiable)）",
+"commissionType": "yes",
+"summary": "珠宝店（retail）销售顾问。原帖写有培训／指导。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96170969",
+"source": "JobStreet",
+"title": "Retail Sales Executive",
+"company": "BELLEZZA CERAMICHE GALLERY SDN. BHD. (formerly known as Apex Ceramics Gallery)",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,200–RM4,500 / 月",
+"commission": "有佣金（原文 Basic Commission, Special Incentive for Premium Products）",
+"commissionType": "yes",
+"summary": "瓷砖展厅（retail）销售执行。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96171549",
+"source": "JobStreet",
+"title": "Sales Executive – Earn up to RM8k - RM10k (Kota Damansara)",
+"company": "EAGLE SECURE TECH SDN. BHD.",
+"location": "Kota Damansara, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,800–RM4,000 / 月",
+"commission": "底薪 + 月佣金，不封顶（原文 No commission cap!）",
+"commissionType": "yes",
+"summary": "安防科技销售，欢迎应届毕业生。佣金不封顶。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96172050",
+"source": "JobStreet",
+"title": "Sales Executive",
+"company": "LumeMinds Sdn Bhd",
+"location": "Putra Heights, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM2,000 / 月",
+"commission": "有佣金（原文 Attractive commission and performance incentives）",
+"commissionType": "yes",
+"summary": "销售执行（LumeMinds）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96172286",
+"source": "JobStreet",
+"title": "Retail Associate (One Utama, KLCC, Mid Valley KL, TRX, Sogo KL)",
+"company": "Bonia Corporation Berhad",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "底薪 + 佣金（原文 Basic Salary + Commission + Incentive，RM3.5K++）",
+"commissionType": "yes",
+"summary": "皮具品牌门店（retail／outlet）销售。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96173056",
+"source": "JobStreet",
+"title": "Product Sales Specialist",
+"company": "Lab Science Solution Sdn Bhd",
+"location": "Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM4,000–RM6,000 / 月",
+"commission": "有佣金（原文 Competitive salary and commission structure）",
+"commissionType": "yes",
+"summary": "实验室产品销售专员，化学背景优先。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96173070",
+"source": "JobStreet",
+"title": "Sales and Marketing Executive",
+"company": "VMAX ASIA PACIFIC SDN. BHD",
+"location": "Puchong, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM6,000–RM9,000 / 月",
+"commission": "底薪 + 佣金不封顶（原文 uncapped sales commissions. There is NO ceiling）",
+"commissionType": "yes",
+"summary": "农业／畜牧／污水处理产品的销售与营销。佣金不封顶。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96173835",
+"source": "JobStreet",
+"title": "Key Account/Sales Executive",
+"company": "Fiamma Group of Companies",
+"location": "Sri Petaling, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "有佣金（原文 attractive commissions and incentives）",
+"commissionType": "yes",
+"summary": "大客户／销售执行（Fiamma），要全马出差。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96173964",
+"source": "JobStreet",
+"title": "Retail Sales Assistant (Pavilion Bukit Bintang",
+"company": "AECO Technologies (M) Sdn Bhd",
+"location": "Bukit Bintang, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM1,850–RM2,200 / 月",
+"commission": "底薪 + 佣金（原文 Attractive Sales Commission Scheme (Basic salary + Commission)）",
+"commissionType": "yes",
+"summary": "电子产品门店（retail／outlet）销售助理，Pavilion Bukit Bintang。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96174635",
+"source": "JobStreet",
+"title": "Sales Supervisor",
+"company": "Itsu World",
+"location": "Mid Valley City, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,500–RM5,000 / 月",
+"commission": "底薪 + 佣金（原文 Attractive basic salary + commission）",
+"commissionType": "yes",
+"summary": "按摩椅品牌门店（retail／outlet）销售主管，Mid Valley。原帖写有培训／指导。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96174897",
+"source": "JobStreet",
+"title": "Communication Executive (Kuala Lumpur)",
+"company": "Omniraise Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,000–RM4,200 / 月",
+"commission": "底薪 RM3,000 + 佣金不封顶（原文 Uncapped commission）",
+"commissionType": "yes",
+"summary": "慈善筹款沟通执行（面对面募款）。原帖写有培训／指导。佣金不封顶。同公司另有 2 则同类帖。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96175142",
+"source": "JobStreet",
+"title": "SALES ADVISOR USED CAR Salesman N SALESGIRL",
+"company": "Lkk speed motors sdn bhd",
+"location": "Kepong, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "底薪 + 佣金（原文 SALARY BASIC + COMMISSION : RM5000-15000）",
+"commissionType": "yes",
+"summary": "二手车（auto）销售。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96175540",
+"source": "JobStreet",
+"title": "Business Development Executive / Associate",
+"company": "Homeland Creation Sdn Bhd",
+"location": "Kuala Lumpur City Centre, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,000–RM3,500 / 月",
+"commission": "底薪 + 业绩佣金（原文 performance-based commissions/incentives）",
+"commissionType": "yes",
+"summary": "业务开发执行（Homeland Creation）。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96175566",
+"source": "JobStreet",
+"title": "SALES CONSULTANT",
+"company": "SING KWUNG JIDOSHA SDN. BHD.",
+"location": "Sungai Besi, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM5,000–RM7,500 / 月",
+"commission": "底薪 + 佣金（原文 Basic + Commission + Incentive）",
+"commissionType": "yes",
+"summary": "三菱汽车（auto）销售顾问。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96175754",
+"source": "JobStreet",
+"title": "Scientific Solutions Specialist (Sales)",
+"company": "Setia Metro Sdn Bhd",
+"location": "Setia Alam, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-28",
+"salary": "",
+"commission": "底薪 + 月佣金（原文 Basic salary + monthly commission + annual incentive）",
+"commissionType": "yes",
+"summary": "科学仪器销售专员，有培训和认证。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96176405",
+"source": "JobStreet",
+"title": "Medical Sales Representative",
+"company": "Dyamed Biotech Sdn Bhd",
+"location": "Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "RM3,500–RM4,500 / 月",
+"commission": "有佣金（原文 comprehensive commission and incentive structures）",
+"commissionType": "yes",
+"summary": "医疗器材销售代表。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96180777",
+"source": "JobStreet",
+"title": "Client Advisor",
+"company": "Louis Vuitton (M) Sdn Bhd",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"commission": "有佣金（原文 Generous commission structure）",
+"commissionType": "yes",
+"summary": "奢侈品门店（retail）顾问（Louis Vuitton）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96180786",
+"source": "JobStreet",
+"title": "Business Development Exucutive",
+"company": "Vetra Sports PLT",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-28",
+"salary": "RM4,000–RM5,000 / 月",
+"commission": "底薪 + 佣金（原文 Attractive sales commission）",
+"commissionType": "yes",
+"summary": "运动用品品牌业务开发。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+},
+{
+"label": "B2B 销售经验",
+"key": "b2b",
+"preferred": true
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96181457",
+"source": "JobStreet",
+"title": "Sales Development Representative",
+"company": "Quazar Technologies",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-28",
+"salary": "RM4,000–RM5,000 / 月",
+"commission": "佣金不封顶（原文 Uncapped commission structure）",
+"commissionType": "yes",
+"summary": "销售开发代表（SDR），陌生开发、约会议。佣金不封顶。",
+"requirements": [
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96181477",
+"source": "JobStreet",
+"title": "INTERIOR DESIGNER & SALES CONSULTANT",
+"company": "Chuangmei International sdn bhd",
+"location": "Subang Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-28",
+"salary": "RM2,700–RM3,500 / 月",
+"commission": "底薪 + 高佣金（原文 high commission）",
+"commissionType": "yes",
+"summary": "室内设计（interior）兼销售顾问。",
+"requirements": [
+{
+"label": "自备交通／车",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96182376",
+"source": "JobStreet",
+"title": "Senior Retail Associate FOOTBALL REPUBLIC PAVILION ELITE",
+"company": "Al-Ikhsan Sports Sdn Bhd (Retail)",
+"location": "Bukit Bintang, Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-28",
+"salary": "RM2,000–RM2,700 / 月",
+"commission": "有佣金（原文 commission/incentive scheme）",
+"commissionType": "yes",
+"summary": "运动用品门店（retail／outlet）高级店员，Pavilion。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96184998",
+"source": "JobStreet",
+"title": "Sales Assistant",
+"company": "AZ ECO GREEN SDN BHD",
+"location": "Klang, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-29",
+"salary": "RM3,000–RM3,500 / 月",
+"commission": "底薪 + 佣金（原文 Attractive Basic Salary + Sales Commission）",
+"commissionType": "yes",
+"summary": "销售助理（AZ Eco Green），提供培训。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96186887",
+"source": "JobStreet",
+"title": "Real Estate Negotiator (Commission-Based)",
+"company": "Private Advertiser",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-29",
+"salary": "RM10,000–RM15,000 / 月（原帖写法）",
+"commission": "高佣金（原文 High Commission + Extra Incentive）",
+"commissionType": "yes",
+"summary": "房地产（property）经纪，佣金制，提供培训和 leads。同公司另有 1 则同类帖（Property Sales）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96126953",
+"source": "JobStreet",
+"title": "Team Leader Operations",
+"company": "APPSHILL CONSULTING SDN. BHD.",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM10,000–RM12,000 / 月",
+"summary": "日语客服中心（call center）组长，带一组客服、处理升级来电，要求弹性班次。",
+"requirements": [
+{
+"label": "日语和英语流利（说写）",
+"preferred": false
+},
+{
+"label": "2–4 年相关经验",
+"preferred": true
+},
+{
+"label": "能带团队、做绩效辅导",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96140565",
+"source": "JobStreet",
+"title": "IT Service Desk Team Lead (Japanese Speaking)",
+"company": "ServiceOne Limited",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"summary": "带领远程 IT 服务台团队，用日语和英语给日语用户做技术支持（客服类）。",
+"requirements": [
+{
+"label": "会日语（日语和英语支持）",
+"preferred": false
+},
+{
+"label": "IT 服务台带团队经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96164742",
+"source": "JobStreet",
+"title": "Executive Assistant to Managing Director ( Japanese Speaker)",
+"company": "Uchida MK Sdn Bhd",
+"location": "Shah Alam, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"summary": "董事经理的执行助理，Shah Alam Seksyen 26。",
+"requirements": [
+{
+"label": "日语 N2 以上（必需）",
+"preferred": false
+},
+{
+"label": "专业英语",
+"preferred": false
+},
+{
+"label": "3 年以上执行助理经验",
+"preferred": false
+},
+{
+"label": "商科相关学士",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.jobstreet.com/job/96181934",
+"source": "JobStreet",
+"title": "CC Support Office Representative (Japanese Speaker)",
+"company": "Givaudan",
+"location": "Petaling, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-11-28",
+"salary": "",
+"summary": "香精香料公司支持办公室代表（日语），原帖正文未能读到细节，按职称收录。",
+"requirements": [
+{
+"label": "会日语（职称写 Japanese Speaker）",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://www.maukerja.my/en/job/98cqL4WeSR-customer-service-officer-japanese-language",
+"source": "Maukerja",
+"title": "Customer Service Officer (Japanese Language)",
+"company": "Agensi Pekerjaan Asia Recruit Sdn Bhd",
+"location": "Bandar Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "RM9,000–RM11,000 / 月",
+"summary": "日语客服（电邮／在线聊天），周一至五 9am–6pm，提供培训和工作准证。同公司另有 4 则同类帖（Live Chat、Email Support、Customer Care 等）。",
+"requirements": [
+{
+"label": "精通日语",
+"preferred": false
+},
+{
+"label": "SPM／文凭",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://www.maukerja.my/en/job/GUqQ9C2y4b-technical-support-japanese-speaker",
+"source": "Maukerja",
+"title": "Technical Support (Japanese Speaker)",
+"company": "DXC Technology",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-11-26",
+"salary": "",
+"summary": "IT 技术支持（软硬件问题），服务日语用户（客服类）。同公司另有 2 则同类帖（Cloud Specialist、IT Engineer 入门）。",
+"requirements": [
+{
+"label": "日语 JLPT N2（说写流利）",
+"preferred": false
+},
+{
+"label": "技术环境排障经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
+},
+{
+"url": "https://my.hiredly.com/jobs/jobs-malaysia-nexea-venture-capital-angel-investment-network-job-business-development-executive-8",
+"source": "Hiredly",
+"title": "Business Development Executive",
+"company": "NEXEA Venture Capital & Angel Investment Network",
+"location": "Subang Jaya, Selangor",
+"region": "selangor",
+"role": "sales",
+"sector": "other",
+"postedAt": "2026-11-27",
+"salary": "",
+"commission": "底薪 + 佣金（原文 Commissions provided (on top of base pay)）",
+"commissionType": "yes",
+"summary": "创投／天使投资网络的业务开发，WhatsApp、LinkedIn 等外展开发客户；混合办公（3 天办公室 2 天在家）。",
+"requirements": [],
+"firstSeen": "2026-11-29",
+"batch": "2026-11-30T00:30:00+08:00",
+"checkedAt": "2026-11-29"
 }
 ]
 }
