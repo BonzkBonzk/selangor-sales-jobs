@@ -371,8 +371,9 @@
     $('d-back').onclick = closeDetail;
     renderCal();
 
-    const upd = data.updatedAt ? new Date(data.updatedAt).toLocaleString('zh-MY', { timeZone:'Asia/Kuala_Lumpur', month:'numeric', day:'numeric', hour:'2-digit', minute:'2-digit' }) : '—';
-    $('meta').innerHTML = `<span id="sync-badge" title="${esc(syncStatus)}">${syncCfg ? (syncStatus.startsWith('已同步') ? '✓ 已同步' : '⚠︎ 未同步') : ''}</span>`;
+    const updD = data.updatedAt ? new Date(new Date(data.updatedAt).getTime() + 8 * 3600e3) : null;
+    const upd = updD ? `${updD.getUTCMonth() + 1}/${updD.getUTCDate()} ${String(updD.getUTCHours()).padStart(2, '0')}:${String(updD.getUTCMinutes()).padStart(2, '0')}` : '—';
+    $('meta').innerHTML = `<span id="upd-at" title="职位资料最后更新（马来西亚时间）">最后更新 ${esc(upd)}</span> <span id="sync-badge" title="${esc(syncStatus)}">${syncCfg ? (syncStatus.startsWith('已同步') ? '✓ 已同步' : '⚠︎ 未同步') : ''}</span>`;
     const newCount = g.list.filter(isNewJob).length;
     const latestTxt = latest ? new Date(latest).toLocaleDateString('zh-MY', { timeZone:'Asia/Kuala_Lumpur', month:'numeric', day:'numeric' }) : '';
     $('news').hidden = !newCount;
