@@ -67,7 +67,7 @@ def today_of(a):
 
 
 def norm_url(u):
-    """比较用的网址：JobStreet 取 job id，Indeed 取 jk，其他去掉 query、#、结尾斜线。"""
+    """比较用的网址：JobStreet 取 job id，Indeed 取 jk，MYFutureJobs 取 jobId，其他去掉 query、#、结尾斜线。"""
     u = (u or "").strip()
     p = urlsplit(u)
     host = p.netloc.lower().removeprefix("www.")
@@ -80,6 +80,10 @@ def norm_url(u):
         jk = parse_qs(p.query).get("jk")
         if jk:
             return "indeed:" + jk[0]
+    if "myfuturejobs" in host:
+        jid = parse_qs(p.query).get("jobId")
+        if jid:
+            return "myfuturejobs:" + jid[0]
     return host + path.lower()
 
 
