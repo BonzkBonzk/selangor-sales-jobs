@@ -290,6 +290,39 @@
     return ago(ageDays(j.postedAt));
   };
 
+  // JW 打气卡（2026-12-02，用户要求；猫猫图在 cats/）
+  const KITTY = ['calico-stand','cream-stand','tuxedo-stand','tabby-lick','tabby-stand','calico-lick','orange-stand','tabby-lick2','cream-lick'];
+  const CHEER = [
+    '一次没通过，不代表你不够好，只是这扇门不是你的。下一扇在等你 🐾',
+    '找工作本来就是互相挑选。他们错过你，是他们的损失。',
+    '累了就先休息，猫咪都知道：吃饱、睡好，明天再出发。',
+    '你的日语是一点一点练出来的，这份功力不会因为一次结果就消失。',
+    '每一次面试都是练习，下一次你会更从容、更像你自己。',
+    '慢慢来，比较快。适合你的工作一定会来。',
+    '不用每天都很厉害，有在往前走就已经很棒了。',
+    '难过一下没关系，抱抱自己，然后我们继续 🐾',
+    '投出去的每一封，都是在为你自己勇敢一次。'
+  ];
+  const rnd = a => a[Math.floor(Math.random() * a.length)];
+  let cheerNow = null;
+  function renderCheer() {
+    let box = $('cheer');
+    if (!box) { box = document.createElement('div'); box.id = 'cheer'; box.className = 'cheer'; $('meta').closest('.intro').appendChild(box); }
+    let off = ''; try { off = localStorage.getItem('ssd.cheerOff') || ''; } catch {}
+    if (!isJW() || off === todayMY()) { box.hidden = true; return; }
+    if (!cheerNow) cheerNow = { c: rnd(KITTY), m: rnd(CHEER) };
+    box.hidden = false;
+    box.innerHTML = `<img src="cats/${cheerNow.c}.webp" alt="猫猫" width="72" height="96"><div class="cheer-t"><p>${esc(cheerNow.m)}</p><div class="cheer-a"><button class="linkbtn" id="cheer-next">再来一只 🐾</button><button class="linkbtn mute" id="cheer-off">今天先收起</button></div></div>`;
+    $('cheer-next').onclick = () => { let c, m; do { c = rnd(KITTY); } while (c === cheerNow.c); do { m = rnd(CHEER); } while (m === cheerNow.m); cheerNow = { c, m }; renderCheer(); };
+    $('cheer-off').onclick = () => { try { localStorage.setItem('ssd.cheerOff', todayMY()); } catch {} renderCheer(); };
+  }
+  function cheerModal(j) {
+    $('modal-title').textContent = '辛苦了';
+    $('modal-body').innerHTML = `<div class="cheer-pop"><img src="cats/${rnd(['tabby-lick','calico-lick','cream-lick','tabby-lick2'])}.webp" alt="猫猫" width="150" height="200"><p>${esc(j.company || '这家')} 这次没对上，不是你的问题。<br>给自己一点时间难过一下，然后我们继续 🐾</p><button class="primary" id="cheer-ok">好，抱抱自己</button></div>`;
+    $('cheer-ok').onclick = () => $('modal').close();
+    if (!$('modal').open) $('modal').showModal();
+  }
+
   function render() {
     const p = P(), f = p.f;
     document.querySelectorAll('[data-profile]').forEach(b => b.classList.toggle('on', b.dataset.profile === store.profile));
@@ -378,6 +411,7 @@
     const latestTxt = latest ? new Date(latest).toLocaleDateString('zh-MY', { timeZone:'Asia/Kuala_Lumpur', month:'numeric', day:'numeric' }) : '';
     $('news').hidden = !newCount;
     $('news').innerHTML = newCount ? `<b>${newCount}</b> 个新职位（${esc(latestTxt)}） <button class="linkbtn" data-latest="${f.latest ? '0' : '1'}">${f.latest ? '显示全部' : '只看新的 →'}</button>` : '';
+    renderCheer();
   }
 
   function renderDetail(j) {
@@ -511,6 +545,7 @@
       const n = $('s-note').value.trim(); if (n) e.note = n;
       (rec.log ||= []).push(e); rec.stage = s2; if (s2 === '已申请') rec.appliedAt = d;
       touch(p, kind, j.url); save(); $('modal').close();
+      if (s2 === '没通过' && isJW()) { render(); cheerModal(j); return; }
       toast(s2 === '已申请' ? `已记下：${fmtD(d)} 申请了 ${j.company}` : s2 === '准备面试' ? `已记下面试：${fmtD(d)} ${e.t}${syncCfg ? '，订阅日历会自动出现' : ''}` : '已记下');
       render();
     };

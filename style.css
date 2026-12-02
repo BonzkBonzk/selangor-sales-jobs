@@ -413,3 +413,13 @@ html:has(dialog[open]),html:has(dialog[open]) body{overflow:hidden}
 
 /* 2026-11-30 最后更新时间 */
 #upd-at{margin-right:8px;white-space:nowrap}
+
+/* JW 打气卡（2026-12-02） */
+.cheer{flex-basis:100%;display:flex;align-items:center;gap:14px;background:#fbf4ea;border-radius:12px;padding:10px 16px;margin-top:6px}
+.cheer img{width:72px;height:96px;object-fit:contain;flex:none;border-radius:10px}
+.cheer-t p{margin:0;font-size:15px;line-height:1.5;color:var(--ink,#1d1d1f)}
+.cheer-a{display:flex;gap:14px;margin-top:4px;font-size:13px}
+.cheer-a .mute{color:var(--mute)}
+.cheer-pop{text-align:center;padding:4px 8px 10px}
+.cheer-pop img{width:150px;height:200px;object-fit:contain;border-radius:12px}
+.cheer-pop p{margin:8px 0 14px;line-height:1.6}
