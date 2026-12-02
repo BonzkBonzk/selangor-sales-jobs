@@ -290,7 +290,7 @@
     return ago(ageDays(j.postedAt));
   };
 
-  // JW 猫猫打气（2026-12-02，用户要求）：只在 JW 记下进度时出现，不常驻。猫猫图在 cats/
+  // 猫猫打气（2026-12-02，用户要求；KH、JW 都有）：只在 JW 记下进度时出现，不常驻。猫猫图在 cats/
   const KITTY = {
     apply: ['calico-stand','cream-stand','tabby-stand','orange-stand','tuxedo-stand'],
     iv: ['tabby-stand','calico-stand','orange-stand','tuxedo-stand'],
@@ -321,7 +321,7 @@
     fail: { t: '辛苦了', m: [
       '这次没对上，不是你不够好，只是这扇门不是你的。',
       '难过一下没关系。抱抱自己，休息够了，我们再慢慢来。',
-      '他们错过你，是他们的损失。你的日语和努力都还在，一点也没少。',
+      '他们错过你，是他们的损失。你的能力和努力都还在，一点也没少。',
       '找工作本来就是互相挑选。适合你的那一个，还在前面等你 🐾',
       '今天可以不用坚强，猫猫借你靠一下。',
       '一次结果说明不了什么，你还是那个认真又努力的你。',
@@ -351,12 +351,12 @@
       '今天也请记得：你值得一份好工作，也值得被好好对待。',
       '不着急，一步一步来，猫猫一直在 🐾'
   ], b: '收下了 🐾' };
-  // 每天第一次打开 JW 档案时跳一次（只在自己的浏览器、非只读）
+  // 每天第一次打开 KH／JW 档案时各跳一次（只在自己的浏览器、非只读）
   function kittyDaily() {
-    if (!isJW() || readOnly() || $('modal').open) return;
-    let d = ''; try { d = localStorage.getItem('ssd.kittyDay') || ''; } catch {}
+    if (readOnly() || $('modal').open) return;
+    let d = ''; try { d = localStorage.getItem('ssd.kittyDay.' + store.profile) || ''; } catch {}
     if (d === todayMY()) return;
-    try { localStorage.setItem('ssd.kittyDay', todayMY()); } catch {}
+    try { localStorage.setItem('ssd.kittyDay.' + store.profile, todayMY()); } catch {}
     kittyPop('daily', {});
   }
   const KSTAGE = { '已申请':'apply', '准备面试':'iv', '没通过':'fail', '已拿 offer':'offer' };
@@ -591,7 +591,7 @@
       const n = $('s-note').value.trim(); if (n) e.note = n;
       (rec.log ||= []).push(e); rec.stage = s2; if (s2 === '已申请') rec.appliedAt = d;
       touch(p, kind, j.url); save(); $('modal').close();
-      if (isJW() && KSTAGE[s2]) { render(); kittyPop(KSTAGE[s2], j); return; }
+      if (KSTAGE[s2]) { render(); kittyPop(KSTAGE[s2], j); return; }
       toast(s2 === '已申请' ? `已记下：${fmtD(d)} 申请了 ${j.company}` : s2 === '准备面试' ? `已记下面试：${fmtD(d)} ${e.t}${syncCfg ? '，订阅日历会自动出现' : ''}` : '已记下');
       render();
     };
