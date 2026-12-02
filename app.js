@@ -321,6 +321,25 @@
       '一路投、一路等，终于等到了。真的替你开心。'
     ], b: '开心！' }
   };
+  KITTY.daily = ['calico-stand','cream-stand','tuxedo-stand','tabby-stand','orange-stand','tabby-lick','calico-lick','cream-lick','tabby-lick2'];
+  CHEER.daily = { t: '今天的猫猫', m: [
+    '今天也辛苦了。投几封都没关系，先照顾好自己最重要 🐾',
+    '不管今天心情怎样，猫猫都站在你这边。',
+    '慢慢来，适合你的工作会在对的时间出现。',
+    '记得喝水、好好吃饭，再看看有没有喜欢的职位就好。',
+    '你已经走了很远，比你自己以为的还要远。',
+    '累了就先休息，明天的你会更有力气。',
+    '会遇到你这么认真的人，是那家公司的福气。',
+    '今天不用很厉害，只要对自己温柔一点就好。'
+  ], b: '收下了 🐾' };
+  // 每天第一次打开 JW 档案时跳一次（只在自己的浏览器、非只读）
+  function kittyDaily() {
+    if (!isJW() || readOnly() || $('modal').open) return;
+    let d = ''; try { d = localStorage.getItem('ssd.kittyDay') || ''; } catch {}
+    if (d === todayMY()) return;
+    try { localStorage.setItem('ssd.kittyDay', todayMY()); } catch {}
+    kittyPop('daily', {});
+  }
   const KSTAGE = { '已申请':'apply', '准备面试':'iv', '没通过':'fail', '已拿 offer':'offer' };
   const rnd = a => a[Math.floor(Math.random() * a.length)];
   function kittyPop(kind, j) {
@@ -419,6 +438,7 @@
     const latestTxt = latest ? new Date(latest).toLocaleDateString('zh-MY', { timeZone:'Asia/Kuala_Lumpur', month:'numeric', day:'numeric' }) : '';
     $('news').hidden = !newCount;
     $('news').innerHTML = newCount ? `<b>${newCount}</b> 个新职位（${esc(latestTxt)}） <button class="linkbtn" data-latest="${f.latest ? '0' : '1'}">${f.latest ? '显示全部' : '只看新的 →'}</button>` : '';
+    kittyDaily();
   }
 
   function renderDetail(j) {
