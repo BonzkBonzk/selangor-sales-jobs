@@ -419,3 +419,10 @@ html:has(dialog[open]),html:has(dialog[open]) body{overflow:hidden}
 .cheer-pop img{width:150px;height:200px;object-fit:contain;border-radius:12px}
 .cheer-pop p{margin:10px 0 16px;line-height:1.7;font-size:15px}
 .cheer-co{color:var(--mute);font-size:13px}
+/* 猫猫的信封（2026-12-02） */
+.letter{position:fixed;right:18px;bottom:22px;z-index:40;width:56px;height:56px;border-radius:50%;border:0;background:#fbf4ea;box-shadow:0 4px 16px rgba(0,0,0,.14);font-size:28px;line-height:56px;padding:0;cursor:pointer;animation:wobble 2.4s ease-in-out infinite;transform-origin:50% 80%}
+.letter[hidden]{display:none}
+.letter b{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;border-radius:10px;background:#e0533d;color:#fff;font-size:12px;line-height:20px;font-weight:600}
+@keyframes wobble{0%,55%,100%{transform:rotate(0)}60%{transform:rotate(-14deg)}68%{transform:rotate(12deg)}76%{transform:rotate(-9deg)}84%{transform:rotate(6deg)}92%{transform:rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){.letter{animation:none}}
+@media (max-width:860px){.letter{bottom:calc(84px + env(safe-area-inset-bottom))}}

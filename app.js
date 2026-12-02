@@ -336,28 +336,86 @@
       '猫猫高兴得在地上打滚了 🐾'
     ], b: '开心！' }
   };
-  KITTY.daily = ['calico-stand','cream-stand','tuxedo-stand','tabby-stand','orange-stand','tabby-lick','calico-lick','cream-lick','tabby-lick2'];
-  CHEER.daily = { t: '今天的猫猫', m: [
-    '今天也辛苦了。投几封都没关系，先照顾好自己最重要 🐾',
-    '不管今天心情怎样，猫猫都站在你这边。',
-    '慢慢来，适合你的工作会在对的时间出现。',
-    '记得喝水、好好吃饭，再看看有没有喜欢的职位就好。',
-    '你已经走了很远，比你自己以为的还要远。',
-    '累了就先休息，明天的你会更有力气。',
-    '会遇到你这么认真的人，是那家公司的福气。',
-    '今天不用很厉害，只要对自己温柔一点就好。',
+  // 按时间段问候（马来西亚时间）：每个时间段第一次打开各跳一次
+  const ALLCATS = ['calico-stand','cream-stand','tuxedo-stand','tabby-stand','orange-stand','tabby-lick','calico-lick','cream-lick','tabby-lick2'];
+  Object.assign(KITTY, { morning: ALLCATS, noon: ALLCATS, afternoon: ALLCATS, evening: ALLCATS });
+  Object.assign(CHEER, {
+    morning: { t: '早安 ☀️', m: [
+      '早安！今天也是新的开始，慢慢来就好。',
+      '起床啦？先吃个早餐，再来看看今天有什么新职位 🐾',
+      '早晨的你最有精神，今天会有好事发生的。',
+      '早安～记得喝一杯水，对自己说一声加油。',
       '新的一天，愿你遇到一个让你眼睛一亮的职位。',
-      '你比昨天的自己又多走了一步，这样就很好。',
-      '今天也请记得：你值得一份好工作，也值得被好好对待。',
-      '不着急，一步一步来，猫猫一直在 🐾'
-  ], b: '收下了 🐾' };
-  // 每天第一次打开 KH／JW 档案时各跳一次（只在自己的浏览器、非只读）
+      '猫猫比你早起了一点点，在这里等你说早安 🐾'
+    ], b: '早安 🐾' },
+    noon: { t: '午安 🍱', m: [
+      '中午啦，先好好吃饭，职位不会跑掉的。',
+      '吃饱了才有力气，猫猫也正在吃午餐 🐾',
+      '休息一下眼睛，伸个懒腰再继续。',
+      '午安～上午辛苦了，给自己一点喘息的时间。',
+      '记得吃点喜欢的，今天值得一顿好吃的。'
+    ], b: '去吃饭啦' },
+    afternoon: { t: '下午好 ☕', m: [
+      '下午容易累，喝杯茶，猫猫陪你一起慢慢看。',
+      '今天已经过了一半，你做得很好了。',
+      '有点困的话，起来走走、晒晒太阳再回来 🐾',
+      '不用一次做完，挑一两个喜欢的职位就很棒了。',
+      '下午好～你比昨天的自己又多走了一步。'
+    ], b: '继续加油' },
+    evening: { t: '晚上好 🌆', m: [
+      '今天也辛苦了。投几封都没关系，先照顾好自己最重要 🐾',
+      '晚上了，吃饱了吗？今天就轻松看看就好。',
+      '不管今天顺不顺，猫猫都站在你这边。',
+      '你已经走了很远，比你自己以为的还要远。',
+      '今天不用很厉害，只要对自己温柔一点就好。',
+      '会遇到你这么认真的人，是那家公司的福气。'
+    ], b: '收下了 🐾' }
+  });
+  const period = h => h >= 5 && h < 11 ? 'morning' : h >= 11 && h < 14 ? 'noon' : h >= 14 && h < 18 ? 'afternoon' : 'evening';
+  KITTY.sleep = ['cream-lick','calico-lick','tabby-lick','tabby-lick2','cream-stand'];
+  CHEER.sleep = { t: '该睡觉啦 🌙', m: [
+    '这么晚还在看，辛苦了。职位明天还在，先去睡吧 🌙',
+    '猫猫已经打哈欠了……你也早点休息，好吗？',
+    '睡饱的你，明天面试和写简历都会更有精神。',
+    '夜深了，烦恼先放枕头旁边，明天再来处理 🐾',
+    '今天做得够多了，关掉手机，好好睡一觉。',
+    '熬夜会累坏的。猫猫陪你到这里，晚安 🌙'
+  ], b: '好，去睡了 🌙' };
+  // 太晚（马来西亚时间 23:00–04:59）打开网站，每晚提醒一次早点睡
+  const myHour = () => new Date(Date.now() + 8 * 3600000).getUTCHours();
+  const nightKey = () => new Date(Date.now() + 3 * 3600000).toISOString().slice(0, 10); // 当晚日期（凌晨算前一天）
   function kittyDaily() {
     if (readOnly() || $('modal').open) return;
+    const h = myHour();
+    if (h >= 23 || h < 5) {
+      let n = ''; try { n = localStorage.getItem('ssd.kittyNight.' + store.profile) || ''; } catch {}
+      if (n !== nightKey()) {
+        try { localStorage.setItem('ssd.kittyNight.' + store.profile, nightKey()); } catch {}
+        kittyPop('sleep', {});
+      }
+      return; // 深夜只提醒睡觉，不再问候
+    }
+    const per = period(h), key = todayMY() + ':' + per;
     let d = ''; try { d = localStorage.getItem('ssd.kittyDay.' + store.profile) || ''; } catch {}
-    if (d === todayMY()) return;
-    try { localStorage.setItem('ssd.kittyDay.' + store.profile, todayMY()); } catch {}
-    kittyPop('daily', {});
+    if (d === key) return;
+    try { localStorage.setItem('ssd.kittyDay.' + store.profile, key); } catch {}
+    kittyPop(per, {});
+  }
+  // 记进度后不马上跳：右下角出现摇晃的信封 ✉️，点了才打开猫猫的信（按档案存在浏览器，重开网页也还在）
+  const LKEY = () => 'ssd.letters.' + store.profile;
+  const lettersGet = () => { try { return JSON.parse(localStorage.getItem(LKEY())) || []; } catch { return []; } };
+  const lettersSet = a => { try { localStorage.setItem(LKEY(), JSON.stringify(a.slice(-5))); } catch {} };
+  function renderLetter() {
+    let el = $('letter');
+    if (!el) {
+      el = document.createElement('button'); el.id = 'letter'; el.className = 'letter'; el.type = 'button';
+      el.onclick = () => { const a = lettersGet(), x = a.shift(); lettersSet(a); renderLetter(); if (x) kittyPop(x.k, { company: x.c }); };
+      document.body.appendChild(el);
+    }
+    const n = readOnly() ? 0 : lettersGet().length;
+    el.hidden = !n;
+    el.innerHTML = `<span aria-hidden="true">✉️</span>${n > 1 ? `<b>${n}</b>` : ''}`;
+    el.setAttribute('aria-label', `猫猫寄来 ${n} 封信，点开看看`);
   }
   const KSTAGE = { '已申请':'apply', '准备面试':'iv', '没通过':'fail', '已拿 offer':'offer' };
   const rnd = a => a[Math.floor(Math.random() * a.length)];
@@ -458,6 +516,7 @@
     $('news').hidden = !newCount;
     $('news').innerHTML = newCount ? `<b>${newCount}</b> 个新职位（${esc(latestTxt)}） <button class="linkbtn" data-latest="${f.latest ? '0' : '1'}">${f.latest ? '显示全部' : '只看新的 →'}</button>` : '';
     kittyDaily();
+    renderLetter();
   }
 
   function renderDetail(j) {
@@ -591,7 +650,7 @@
       const n = $('s-note').value.trim(); if (n) e.note = n;
       (rec.log ||= []).push(e); rec.stage = s2; if (s2 === '已申请') rec.appliedAt = d;
       touch(p, kind, j.url); save(); $('modal').close();
-      if (KSTAGE[s2]) { render(); kittyPop(KSTAGE[s2], j); return; }
+      if (KSTAGE[s2]) { lettersSet([...lettersGet(), { k: KSTAGE[s2], c: j.company || '' }]); renderLetter(); }
       toast(s2 === '已申请' ? `已记下：${fmtD(d)} 申请了 ${j.company}` : s2 === '准备面试' ? `已记下面试：${fmtD(d)} ${e.t}${syncCfg ? '，订阅日历会自动出现' : ''}` : '已记下');
       render();
     };
