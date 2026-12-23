@@ -210,6 +210,9 @@ def validate(j, rnd, today):
         errs.append("sales 职位要写 commissionType（yes／only）")
     if j.get("commissionType") == "only" and has_amount(j.get("basic")):
         errs.append("commissionType=only 但 basic 有金额")
+    for k in ("contract", "jpBonus"):  # 合约工／日语只是加分（只在是的时候写 true）
+        if k in j and not isinstance(j[k], bool):
+            errs.append(f"{k} 要是 true/false")
     reqs = j.get("requirements")
     if not isinstance(reqs, list):
         errs.append("requirements 要是数组")

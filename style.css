@@ -426,3 +426,6 @@ html:has(dialog[open]),html:has(dialog[open]) body{overflow:hidden}
 @keyframes wobble{0%,55%,100%{transform:rotate(0)}60%{transform:rotate(-14deg)}68%{transform:rotate(12deg)}76%{transform:rotate(-9deg)}84%{transform:rotate(6deg)}92%{transform:rotate(-3deg)}}
 @media (prefers-reduced-motion:reduce){.letter{animation:none}}
 @media (max-width:860px){.letter{bottom:calc(84px + env(safe-area-inset-bottom))}}
+
+/* 超过 7 天没更新的提醒（2026-12-24） */
+#upd-at .stale { color:#c2410c; font-weight:600; }

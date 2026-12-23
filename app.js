@@ -107,9 +107,9 @@
   /* ---------- 条件匹配 ---------- */
   // 把不同写法的同一个条件归成同一个 key，改一次就同步到所有职位
   const CANON = [
-    [/JLPT\s*N?1|N1 程度|N1 level/i, 'jlptn1', 'JLPT N1'],
-    [/JLPT\s*N?2|N2 或以上|BJT/i, 'jlptn2', 'JLPT N2 或以上'],
-    [/JLPT\s*N?3/i, 'jlptn3', 'JLPT N3 或以上'],
+    [/JLPT\s*N?1|\bN1\b/i, 'jlptn1', 'JLPT N1'],
+    [/JLPT\s*N?2|\bN2\b|BJT/i, 'jlptn2', 'JLPT N2 或以上'],
+    [/JLPT\s*N?3|\bN3\b/i, 'jlptn3', 'JLPT N3 或以上'],
     [/(日语母语|native japanese|native speaker)/i, 'native_jp', '日语母语级'],
     [/(商务流利|business[- ]level|商务沟通)/i, 'biz_jp', '日语商务流利'],
     [/^(?!.*日语或韩语).*韩语/, 'korean', '会韩语'],
@@ -155,6 +155,8 @@
   };
 
   /* ---------- 推荐分（软性，只用来排序和提示） ---------- */
+  // 真的要求母语级才算；「N1 或母语」「非母语者须 N2」不算
+  const needNative = j => /native japanese/i.test(j.title) || required(j).some(r => /母语|native/i.test(r.label) && !/非(日语)?母语|或\s*(日语)?母语|母语(级|程度)?\s*或|\bN[123]\b/i.test(r.label));
   const reasons = j => {
     const t = [j.title, j.summary, j.commission, j.salary, j.basic].join(' ');
     const out = []; let s = 0;
@@ -164,8 +166,11 @@
       if (pay && pay[0] >= 8000) { s += 3; out.push(['底线 ≥ RM8k', 'good']); }
       else if (pay && pay[1] >= 8000) { s += 2; out.push(['最高 RM8k+', 'good']); }
       else if (!pay) { out.push(['没写薪资', '']); }
-      else out.push(['低于 RM8k', 'warn']);
-      if (/native|母语/i.test(t + (j.requirements || []).map(r => r.label).join(' '))) { s -= 1; out.push(['要求母语级', 'warn']); }
+      else if (pay[1] >= 5000) out.push(['RM5k–8k', '']);
+      else { s -= 2; out.push(['低于 RM5k', 'warn']); }
+      if (j.jpBonus) { s -= 0.5; out.push(['日语加分', 'gold']); }
+      if (j.contract) out.push(['合约工', 'gold']);
+      if (needNative(j)) { s -= 1; out.push(['要求母语级', 'warn']); }
     } else {
       const reqs = j.requirements || [];
       const reqTxt = reqs.map(r => r.label).join(' ');
@@ -251,7 +256,7 @@
   const niLite = j => { const o = { url:j.url, role:j.role }; if (j.postedAt) o.postedAt = j.postedAt; else if (j.firstSeen) o.firstSeen = j.firstSeen; return o; };
   const lite = j => ({ url:j.url, title:j.title, company:j.company, location:j.location, region:j.region, role:j.role, source:j.source, postedAt:j.postedAt, firstSeen:j.firstSeen, salary:j.salary });
   const snapshot = j => ({ url:j.url, title:j.title, company:j.company, location:j.location, region:j.region, role:j.role, source:j.source,
-    postedAt:j.postedAt, salary:j.salary, basic:j.basic, commission:j.commission, commissionType:j.commissionType, summary:j.summary, sector:j.sector, requirements:j.requirements });
+    postedAt:j.postedAt, salary:j.salary, basic:j.basic, commission:j.commission, commissionType:j.commissionType, summary:j.summary, sector:j.sector, contract:j.contract, jpBonus:j.jpBonus, requirements:j.requirements });
 
   function purge() {
     const p = P(); let n = 0;
@@ -372,6 +377,16 @@
     ], b: '收下了 🐾' }
   });
   const period = h => h >= 5 && h < 11 ? 'morning' : h >= 11 && h < 14 ? 'noon' : h >= 14 && h < 18 ? 'afternoon' : 'evening';
+  KITTY.cancel = KITTY.fail;
+  CHEER.cancel = { t: '抱抱你', m: [
+    '变动来得突然，不是你做错了什么。先歇一歇，不急。',
+    '你拿到过这个机会，这件事是真的，谁也拿不走 🐾',
+    '那是他们的选择，不是对你的打分。',
+    '难过也好，松一口气也好，两种心情都可以有。',
+    '合约会变，你学过的、会的，都还好好地在你身上。',
+    '今天不用想下一步。吃点喜欢的，猫猫陪着你。',
+    '等你想重新开始的时候再开始，我们都在。'
+  ], b: '好，慢慢来' };
   KITTY.sleep = ['cream-lick','calico-lick','tabby-lick','tabby-lick2','cream-stand'];
   CHEER.sleep = { t: '该睡觉啦 🌙', m: [
     '这么晚还在看，辛苦了。职位明天还在，先去睡吧 🌙',
@@ -417,7 +432,7 @@
     el.innerHTML = `<span aria-hidden="true">✉️</span>${n > 1 ? `<b>${n}</b>` : ''}`;
     el.setAttribute('aria-label', `猫猫寄来 ${n} 封信，点开看看`);
   }
-  const KSTAGE = { '已申请':'apply', '准备面试':'iv', '没通过':'fail', '已拿 offer':'offer' };
+  const KSTAGE = { '已申请':'apply', '准备面试':'iv', '没通过':'fail', '合约取消':'cancel', '已拿 offer':'offer' };
   const rnd = a => a[Math.floor(Math.random() * a.length)];
   function kittyPop(kind, j) {
     const c = CHEER[kind], co = j.company ? esc(j.company) + '<br>' : '';
@@ -510,7 +525,8 @@
 
     const updD = data.updatedAt ? new Date(new Date(data.updatedAt).getTime() + 8 * 3600e3) : null;
     const upd = updD ? `${updD.getUTCMonth() + 1}/${updD.getUTCDate()} ${String(updD.getUTCHours()).padStart(2, '0')}:${String(updD.getUTCMinutes()).padStart(2, '0')}` : '—';
-    $('meta').innerHTML = `<span id="upd-at" title="职位资料最后更新（马来西亚时间）">最后更新 ${esc(upd)}</span> <span id="sync-badge" title="${esc(syncStatus)}">${syncCfg ? (syncStatus.startsWith('已同步') ? '✓ 已同步' : '⚠︎ 未同步') : ''}</span>`;
+    const staleDays = data.updatedAt ? Math.floor((Date.now() - new Date(data.updatedAt)) / DAY) : 0;
+    $('meta').innerHTML = `<span id="upd-at" title="职位资料最后更新（马来西亚时间）">最后更新 ${esc(upd)}${staleDays > 7 ? `<b class="stale"> · ${staleDays} 天没更新</b>` : ''}</span> <span id="sync-badge" title="${esc(syncStatus)}">${syncCfg ? (syncStatus.startsWith('已同步') ? '✓ 已同步' : '⚠︎ 未同步') : ''}</span>`;
     const newCount = g.list.filter(isNewJob).length;
     const latestTxt = latest ? new Date(latest).toLocaleDateString('zh-MY', { timeZone:'Asia/Kuala_Lumpur', month:'numeric', day:'numeric' }) : '';
     $('news').hidden = !newCount;
@@ -528,7 +544,7 @@
     const reqs = (j.requirements || []);
     const rq = required(j);
     const pct = rq.length ? Math.round(100 * rq.filter(x => fit(x) === 'no').length / rq.length) : 0;
-    const STAGES = ['想申请','已申请','准备面试','面试完','等结果','已拿 offer','没通过','不考虑'];
+    const STAGES = ['想申请','已申请','准备面试','面试完','等结果','已拿 offer','合约取消','没通过','不考虑'];
     const stageSel = (kind, rec) => `<select class="stage" data-kind="${kind}" aria-label="${kind === 'fav' ? '收藏' : '练习'}的跟进状态">${STAGES.map(s => `<option${rec.stage === s ? ' selected' : ''}>${s}</option>`).join('')}</select>`;
     const btnFav = `<button data-kind="fav" class="keep ${fav ? 'on' : ''}">${fav ? '❤ 已收藏' : '♡ 收藏'}</button>`;
     const btnPrac = `<button data-kind="prac" class="keep ${prac ? 'on prac' : ''}">${prac ? '🎯 已练习' : '🎯 练习'}</button>`;
@@ -613,7 +629,7 @@
 
   /* ---------- 申请与面试进度 ---------- */
   const fmtD = d => { const [y, m, dd] = d.split('-'); return `${+m}/${+dd}`; };
-  const VERB = { '已申请':'申请了', '准备面试':'面试', '面试完':'面试完', '等结果':'等结果', '已拿 offer':'拿到 offer', '没通过':'没通过', '不考虑':'决定不考虑', '想申请':'想申请' };
+  const VERB = { '已申请':'申请了', '准备面试':'面试', '面试完':'面试完', '等结果':'等结果', '已拿 offer':'拿到 offer', '合约取消':'合约／offer 被取消', '没通过':'没通过', '不考虑':'决定不考虑', '想申请':'想申请' };
   function progressHTML(j, fav, prac, mStage = '') {
     const rows = [];
     for (const [kind, rec] of [['fav', fav], ['prac', prac]]) if (rec) for (const e of (rec.log || [])) rows.push({ kind, e });
@@ -628,7 +644,7 @@
   }
   function stageModal(j, kind, stage, chooseStage = false) {
     const p = P(), rec = p[kind][j.url]; if (!rec || readOnly()) return;
-    const STG = ['已申请','准备面试','面试完','等结果','已拿 offer','没通过','不考虑','想申请'];
+    const STG = ['已申请','准备面试','面试完','等结果','已拿 offer','合约取消','没通过','不考虑','想申请'];
     const title = stage === '已申请' ? '几时申请的？' : stage === '准备面试' ? '面试是几时？' : '记下这一步';
     modal(title, `<p class="hint">「${esc(j.title)}」— ${esc(j.company)}（${kind === 'fav' ? '收藏' : '练习'}）</p>
       <div class="form">
