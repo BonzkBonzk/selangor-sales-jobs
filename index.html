@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f3f5f1">
 <title>Job</title>
-<link rel="stylesheet" href="style.css?v=20261224b">
-<script defer src="app.js?v=20261224b"></script>
+<link rel="stylesheet" href="style.css?v=20261224c">
+<script defer src="app.js?v=20261224c"></script>
 </head>
 <body>
 <header class="top"><div class="shell top-inner">
@@ -49,6 +49,8 @@
         <span aria-hidden="true">–</span>
         <input id="f-max" type="number" min="0" step="500" placeholder="最高" aria-label="最高月薪"></span>
       <label class="chk"><input id="f-latest" type="checkbox"> 只看 NEW</label>
+      <select id="f-emp" aria-label="雇佣类型"><option value="">长期＋合约</option><option value="perm">不看合约工</option><option value="contract">只看合约工</option></select>
+      <label class="chk"><input id="f-wfh" type="checkbox"> 在家工作</label>
       <label class="chk" id="only-comm-wrap"><input id="f-only" type="checkbox"> 只看纯佣金</label>
     </div>
   </section>

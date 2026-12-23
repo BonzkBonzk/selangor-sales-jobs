@@ -14,7 +14,7 @@
     sales_target:'能按销售目标工作', solar:'Solar／能源相关经验', crm:'会用 CRM',
     english:'英语沟通', malay:'马来语沟通', mandarin:'普通话沟通', cantonese:'广东话沟通',
     drive:'有效汽车驾照', vehicle:'有自己的交通工具', travel:'愿意外出拜访客户／出差', weekends:'接受周末／公假或轮班', spm:'SPM 或以上',
-    native_jp:'日语母语级', biz_jp:'日语商务流利', korean:'会韩语', vietnamese:'会越南语', thai:'会泰语'
+    native_jp:'日语母语级', biz_jp:'日语商务流利', jp:'会日语／日语流利', korean:'会韩语', vietnamese:'会越南语', thai:'会泰语'
   };
   const DEFAULT_FACTS = {
     KH: { english:'yes', malay:'yes', mandarin:'yes', cantonese:'yes', diploma:'yes', sales:'yes', sales1:'yes', retail:'yes', retail2:'yes', appliances:'yes', sales_target:'yes' },
@@ -112,7 +112,7 @@
     [/JLPT\s*N?3|\bN3\b/i, 'jlptn3', 'JLPT N3 或以上'],
     [/(日语母语|native japanese|native speaker)/i, 'native_jp', '日语母语级'],
     [/(商务流利|business[- ]level|商务沟通)/i, 'biz_jp', '日语商务流利'],
-    [/^(?!.*日语或韩语).*韩语/, 'korean', '会韩语'],
+    [/^(?!.*(日语或韩语|韩语或日语|或韩语)).*韩语/, 'korean', '会韩语'],
     [/越南语/, 'vietnamese', '会越南语'],
     [/泰语/, 'thai', '会泰语'],
     [/(驾照|licen[cs]e)/i, 'drive', '有效汽车驾照'],
@@ -125,7 +125,8 @@
     [/diploma/i, 'diploma', 'Diploma'],
     [/(周末|公假|weekend|6 天|六天|轮班|shift)/i, 'weekends', '接受周末／公假或轮班'],
     [/(出差|外出拜访|travel|勘察现场)/i, 'travel', '愿意外出拜访客户／出差'],
-    [/^SPM/i, 'spm', 'SPM 或以上']
+    [/^SPM/i, 'spm', 'SPM 或以上'],
+    [/^(?!.*(母语|翻译|口译|经验)).*(日语|japanese)/i, 'jp', '会日语／日语流利']
   ];
   const canon = r => {
     if (r.key && !['english','malay','mandarin'].includes(r.key)) return r.key;
@@ -134,7 +135,7 @@
   };
   const reqKey = r => { const c = canon(r); return c ? 'fact:' + c : 'label:' + r.label.normalize('NFKC').toLowerCase().replace(/[\s，。、,.!?！？:：;；（）()]+/g,' ').trim(); };
   // 有学士学位的，SPM／Diploma 条件自动算符合
-  const fit = r => { const k = reqKey(r), p = P(); if ((k === 'fact:diploma' || k === 'fact:spm') && p.facts.bachelor === 'yes') return 'yes'; return (k.startsWith('fact:') ? p.facts[k.slice(5)] : p.answers[k]) || 'unknown'; };
+  const fit = r => { const k = reqKey(r), p = P(); if (k === 'fact:jp' && !(p.facts.jp) && (p.facts.jlptn1 === 'yes' || p.facts.biz_jp === 'yes')) return 'yes'; if ((k === 'fact:diploma' || k === 'fact:spm') && p.facts.bachelor === 'yes') return 'yes'; return (k.startsWith('fact:') ? p.facts[k.slice(5)] : p.answers[k]) || 'unknown'; };
   const setFit = (r, v) => { const p = P(), k = reqKey(r); if (k.startsWith('fact:')) p.facts[k.slice(5)] = v; else p.answers[k] = v; touchFacts(p); save(); };
   const required = j => (j.requirements || []).filter(r => !r.preferred);
   const unmetRatio = j => { const rq = required(j); return rq.length ? rq.filter(r => fit(r) === 'no').length / rq.length : 0; };
@@ -232,12 +233,20 @@
   // 没写发布日期的职位：当作第一次抓到那天发布，30 天后自动移出列表
   const dateOf = j => (j && (j.postedAt || j.firstSeen)) || '';
   const fresh = j => dateOf(j) ? ageDays(dateOf(j)) <= 30 : true;
+  const isWfh = j => /remote|work from home|\bwfh\b|远程|在家工作|在家/i.test([j.title, j.location, j.summary].join(' '));
+  const matchQ = j => {
+    const q = (P().f.q || '').trim().toLowerCase(); if (!q) return true;
+    const hay = [j.title, j.company, j.location, j.summary, j.commission, j.source].join(' ').toLowerCase();
+    return q.split(/\s+/).every(w => hay.includes(w));
+  };
   const passFilters = j => {
     const f = P().f;
     const inKLV = j.region === 'selangor' || j.region === 'kl';
     if (!inKLV) return false; // 只看雪兰莪 + 吉隆坡（地区、方向、来源筛选已拿掉）
     if (f.latest && !(latestBatch && j.batch === latestBatch)) return false;
     if (!isJW() && f.only && j.commissionType !== 'only') return false;
+    if (isJW() && f.emp && (f.emp === 'contract') !== !!j.contract) return false;
+    if (f.wfh && !isWfh(j)) return false;
     if (f.pay === 'yes' && !hasPay(j)) return false;
     if (f.pay === 'no' && hasPay(j)) return false;
     if (f.min || f.max) {
@@ -245,11 +254,7 @@
       if (!r) return false;
       if (r[1] < (f.min || 0) || r[0] > (f.max || Infinity)) return false;
     }
-    if (f.q) {
-      const hay = [j.title, j.company, j.location, j.summary, j.commission, j.source].join(' ').toLowerCase();
-      if (!f.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
-    }
-    return true;
+    return matchQ(j);
   };
 
   // 无兴趣只存精简资料（列表用 jobs.json 的完整资料），省同步空间：Google Sheet 一格上限 50,000 字
@@ -448,18 +453,22 @@
     document.querySelectorAll('[data-profile]').forEach(b => b.classList.toggle('on', b.dataset.profile === store.profile));
     document.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
     $('title').textContent = isJW() ? '日语职位' : '销售职位';
-    $('only-comm-wrap').hidden = isJW();
+    $('only-comm-wrap').hidden = isJW(); $('f-emp').hidden = !isJW();
+    $('f-emp').value = f.emp || ''; $('f-wfh').checked = !!f.wfh;
     $('f-sort').value = f.sort || 'score';
     $('f-min').value = f.min || ''; $('f-max').value = f.max || '';
     $('f-pay').value = f.pay || '';
     $('f-only').checked = !!f.only;
     $('f-latest').checked = !!f.latest;
-    { const n = [f.min, f.max, f.latest, !isJW() && f.only].filter(Boolean).length; $('adv-n').textContent = n ? ' · ' + n : ''; $('adv-btn').classList.toggle('active', n > 0); }
+    { const n = [f.min, f.max, f.latest, f.wfh, isJW() && f.emp, !isJW() && f.only].filter(Boolean).length; $('adv-n').textContent = n ? ' · ' + n : ''; $('adv-btn').classList.toggle('active', n > 0); }
     $('q').value = f.q || '';
 
     const g = groups();
     for (const k of ['list','fav','prac','ni','hidden']) $('n-' + k).textContent = g[k].length;
-    let rows = (g[tab] || []).filter(j => tab === 'fav' || tab === 'prac' || tab === 'ni' ? true : passFilters(j));
+    let own = tab === 'fav' || tab === 'prac' || tab === 'ni', rows = (g[tab] || []).filter(own ? matchQ : passFilters);
+    // 收藏、练习、无兴趣只用搜索；薪资、排序、筛选在这里没作用，收起来
+    for (const id of ['f-pay','f-sort','adv-btn']) $(id).hidden = own;
+    $('adv').hidden = own || $('adv-btn').getAttribute('aria-expanded') !== 'true';
     const sc = new Map(rows.map(j => [j.url, reasons(j)]));
     const sort = f.sort || 'score';
     rows.sort((a, b) => sort === 'new' ? dateOf(b).localeCompare(dateOf(a))
@@ -489,12 +498,13 @@
       const isNew = isNewJob(j);
       const expired = (tab === 'fav' || tab === 'prac') && (a !== null && a > 30 || !byUrl.has(j.url));
       const st = (tab === 'fav' || tab === 'prac') ? p[tab][j.url]?.stage : '';
-      return `${divider}<button class="item${j.url === selected ? ' sel' : ''}" data-url="${esc(j.url)}">
+      const quick = (tab === 'list' || tab === 'hidden') && !readOnly();
+      return `${divider}<div class="iw${quick ? ' q' : ''}"><button class="item${j.url === selected ? ' sel' : ''}" data-url="${esc(j.url)}">
         <span class="row1">${isNew ? '<em class="new">NEW</em>' : ''}${p.fav[j.url] ? '<em class="heart">❤</em>' : ''}${p.prac[j.url] ? '<em class="prac">🎯</em>' : ''}<strong>${esc(j.title)}</strong></span>
         <span class="co">${esc(j.company)} · ${esc(j.location || '')}</span>
         <span class="row3"><b${j.salary ? '' : ' class="nopay"'}>${esc(j.salary || (j.commission ? '没写底薪' : '没写薪资'))}</b><i>${esc(when(j))}</i></span>
-        <span class="tags">${tab === 'hidden' ? required(j).filter(x => fit(x) === 'no').map(x => chip('× ' + x.label.slice(0, 18), 'warn')).join('') : ''}${tab !== 'list' && j.commissionType === 'only' ? chip('纯佣金','gold') : ''}${st ? chip(st + ((tab === 'fav' || tab === 'prac') && p[tab][j.url]?.appliedAt && st !== '想申请' ? ' · ' + fmtD(p[tab][j.url].appliedAt) + ' 申请' : ''),'green') : ''}${expired ? chip(a !== null && a > 30 ? '超过 30 天' : '已下架','old30') : ''}${tab === 'ni' ? chip('标记于 ' + markedAt(p.ni[j.url]?.at), 'neutral') : ''}${tab === 'list' ? cardTags(r) : ''}</span>
-      </button>`;
+        <span class="tags">${tab === 'hidden' ? required(j).filter(x => fit(x) === 'no').map(x => chip('× ' + x.label.slice(0, 18), 'warn')).join('') : ''}${tab !== 'list' && j.commissionType === 'only' ? chip('纯佣金','gold') : ''}${st ? chip(st + ((tab === 'fav' || tab === 'prac') && p[tab][j.url]?.appliedAt && st !== '想申请' ? ' · ' + fmtD(p[tab][j.url].appliedAt) + ' 申请' : ''),'green') : ''}${st === '已申请' && p[tab][j.url]?.appliedAt && ageDays(p[tab][j.url].appliedAt) >= 14 ? chip('等了 ' + ageDays(p[tab][j.url].appliedAt) + ' 天，可以问问进度', 'neutral') : ''}${expired ? chip(a !== null && a > 30 ? '超过 30 天' : '已下架','old30') : ''}${tab === 'ni' ? chip('标记于 ' + markedAt(p.ni[j.url]?.at), 'neutral') : ''}${tab === 'list' ? cardTags(r) : ''}</span>
+      </button>${quick ? `<span class="quick"><button data-q="ni" data-u="${esc(j.url)}" aria-label="无兴趣：${esc(j.title)}" title="无兴趣">✕</button><button data-q="fav" data-u="${esc(j.url)}" aria-label="收藏：${esc(j.title)}" title="收藏">♡</button></span>` : ''}</div>`;
     }).join('') : `<p class="empty">${tab === 'fav' ? '还没有收藏' : tab === 'prac' ? '还没有练习' : tab === 'ni' ? '没有' : tab === 'hidden' ? '没有<br><button class="primary" id="go-set">我的条件</button>' : '没有符合的职位'}</p>`) + pagerBot;
     if (tab === 'ni' && rows.length) $('list').querySelector('.pager.top')?.insertAdjacentHTML('afterend', '<p class="ni-hint">按标记时间排，最新标记的在最上面；点开后按「恢复」放回列表</p>');
     $('list').querySelectorAll('.f-per').forEach(el => el.onchange = () => { P().f.per = +el.value; page = 0; save(); render(); });
@@ -708,7 +718,9 @@
   }
 
   function modal(title, html) { $('modal-title').textContent = title; $('modal-body').innerHTML = html; $('modal').showModal(); }
-  let tt; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 3500); }
+  let tt; function toast(m, undo) { const t = $('toast'); t.textContent = m; t.classList.toggle('act', !!undo);
+    if (undo) { const b = document.createElement('button'); b.type = 'button'; b.textContent = '撤销'; b.onclick = () => { t.classList.remove('show', 'act'); undo(); }; t.append(b); }
+    t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show', 'act'), undo ? 6000 : 3500); }
 
   function conditionStats() {
     // 统计这个档案的职位里，每个必需条件出现几次
@@ -778,13 +790,24 @@
   const bindF = (id, key, fn = e => e.target.value) => $(id).addEventListener(id === 'q' ? 'input' : 'change', e => { P().f[key] = fn(e); page = 0; save(); render(); });
   bindF('q','q'); bindF('f-sort','sort');
   bindF('f-pay','pay'); bindF('f-min','min', e => +e.target.value || 0); bindF('f-max','max', e => +e.target.value || 0);
+  bindF('f-emp','emp'); bindF('f-wfh','wfh', e => e.target.checked);
   bindF('f-only','only', e => e.target.checked);
   bindF('f-latest','latest', e => e.target.checked);
   $('adv-btn').onclick = () => { const el = $('adv'); el.hidden = !el.hidden; $('adv-btn').setAttribute('aria-expanded', String(!el.hidden)); };
   $('news').addEventListener('click', e => { const b = e.target.closest('[data-latest]'); if (!b) return; P().f.latest = b.dataset.latest === '1'; tab = 'list'; page = 0; save(); render(); });
   document.querySelectorAll('[data-profile]').forEach(b => b.onclick = () => { store.profile = b.dataset.profile; save(); selected = ''; stick = false; page = 0; purge(); render(); });
   document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { tab = b.dataset.tab; selected = ''; stick = false; page = 0; render(); });
+  // 卡片上直接收藏／无兴趣，不用点进详情；按错可以在提示里「撤销」
+  function quickMark(kind, url) {
+    const j = byUrl.get(url), p = P(); if (!j || readOnly()) return;
+    if (kind === 'fav') put(p, 'fav', url, { job: snapshot(j), at: new Date().toISOString(), stage:'想申请' });
+    else put(p, 'ni', url, { job: niLite(j), at: new Date().toISOString() });
+    if (selected === url) advance = url;
+    save(); render();
+    toast(kind === 'fav' ? '已收藏' : '已移到「无兴趣」', () => { drop(P(), kind, url); save(); render(); });
+  }
   $('list').addEventListener('click', e => {
+    const qb = e.target.closest('[data-q]'); if (qb) return quickMark(qb.dataset.q, qb.dataset.u);
     const it = e.target.closest('.item'); if (!it) return;
     selected = it.dataset.url; stick = false; render(); openDetail();
   });

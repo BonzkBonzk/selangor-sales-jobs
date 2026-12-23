@@ -5964,6 +5964,150 @@
 "firstSeen": "2026-12-24",
 "batch": "2026-12-24T01:00:00+08:00",
 "jpBonus": true
+},
+{
+"url": "https://malaysia.indeed.com/viewjob?jk=17740b236eb92fd4",
+"source": "Indeed",
+"title": "Sales Operations Specialist (Japanese Speaker – JLPT N1)",
+"company": "Inov8 Solutions（猎头）",
+"location": "Kuala Lumpur (Hybrid)",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "",
+"datePending": true,
+"checkedAt": "2026-12-24",
+"salary": "RM8,000 – RM10,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "只收有 N1 证书的马来西亚公民。核对 AI 找来的潜在客户、整理 Salesforce 客户资料、分派给销售；后勤为主，不是电话客服。",
+"requirements": [
+{
+"label": "JLPT N1 证书",
+"preferred": false
+},
+{
+"label": "英语读写和口语良好",
+"preferred": false
+},
+{
+"label": "销售支援、客户成功或 CRM 经验（2 年）",
+"preferred": true
+},
+{
+"label": "会用 Salesforce",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-24",
+"batch": "2026-12-24T01:00:00+08:00"
+},
+{
+"url": "https://malaysia.indeed.com/viewjob?jk=e1784c869bd85a7a",
+"source": "Indeed",
+"title": "Gaming - Customer Service (Bilingual Japanese & English)",
+"company": "Inov8 Solutions（猎头）",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "",
+"datePending": true,
+"checkedAt": "2026-12-24",
+"salary": "RM8,000 – RM9,500 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "游戏玩家客服，处理游戏内查询和投诉；原帖也写成日语内容审核，投之前问清楚。2027 年 1 月起上班，每周 5 天轮班；日语在原帖列为优先条件。",
+"requirements": [
+{
+"label": "1 年游戏客服或相关经验",
+"preferred": false
+},
+{
+"label": "熟悉游戏和动漫文化",
+"preferred": false
+},
+{
+"label": "日语",
+"preferred": true
+},
+{
+"label": "学士学位",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-24",
+"batch": "2026-12-24T01:00:00+08:00",
+"jpBonus": true
+},
+{
+"url": "https://malaysia.indeed.com/viewjob?jk=3db6059e4760df06",
+"source": "Indeed",
+"title": "KERING Accountant - P2P Invoice Processing (Japanese Speaker)",
+"company": "Kering",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "",
+"datePending": true,
+"checkedAt": "2026-12-24",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "精品集团的应付账款：处理发票、回复供应商、月结。",
+"requirements": [
+{
+"label": "JLPT N2–N3",
+"preferred": false
+},
+{
+"label": "会计学位或专业资格",
+"preferred": false
+},
+{
+"label": "4–5 年相关经验",
+"preferred": false
+},
+{
+"label": "会用 SAP",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-24",
+"batch": "2026-12-24T01:00:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=e17c7ed20ad9438ab4dbb9cb728ea64b",
+"source": "MYFutureJobs",
+"title": "Bilingual (English & Japanese) Sales Specialist",
+"company": "PTC Systems",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-09",
+"checkedAt": "2026-12-24",
+"salary": "RM10,000 起 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "向在马日系公司销售 IT 系统整合方案，用日语或英语打电话和 email 开发客户。薪资取自同一职位的 Indeed 帖。",
+"requirements": [
+{
+"label": "日语和英语流利",
+"preferred": false
+},
+{
+"label": "IT 方案销售经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-24",
+"batch": "2026-12-24T01:00:00+08:00"
 }
 ]
 }
