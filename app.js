@@ -455,7 +455,7 @@
     $('title').textContent = isJW() ? '日语职位' : '销售职位';
     $('only-comm-wrap').hidden = isJW(); $('f-emp').hidden = !isJW();
     $('f-emp').value = f.emp || ''; $('f-wfh').checked = !!f.wfh;
-    $('f-sort').value = f.sort || 'score';
+    $('f-sort').value = f.sort || 'score'; $('f-own').value = f.own || 'new';
     $('f-min').value = f.min || ''; $('f-max').value = f.max || '';
     $('f-pay').value = f.pay || '';
     $('f-only').checked = !!f.only;
@@ -468,14 +468,16 @@
     let own = tab === 'fav' || tab === 'prac' || tab === 'ni', rows = (g[tab] || []).filter(own ? matchQ : passFilters);
     // 收藏、练习、无兴趣只用搜索；薪资、排序、筛选在这里没作用，收起来
     for (const id of ['f-pay','f-sort','adv-btn']) $(id).hidden = own;
+    const ownSort = tab === 'fav' || tab === 'prac'; $('f-own').hidden = !ownSort;
     $('adv').hidden = own || $('adv-btn').getAttribute('aria-expanded') !== 'true';
     const sc = new Map(rows.map(j => [j.url, reasons(j)]));
     const sort = f.sort || 'score';
     rows.sort((a, b) => sort === 'new' ? dateOf(b).localeCompare(dateOf(a))
       : sort === 'pay' ? ((payRange(b.salary) || [0,0])[1] - (payRange(a.salary) || [0,0])[1])
       : (sc.get(b.url).score - sc.get(a.url).score) || dateOf(b).localeCompare(dateOf(a)));
-    // 收藏、练习、无兴趣：按标记时间排，最新标记的在最上面（按错最容易找回）
+    // 无兴趣：按标记时间排，最新标记的在最上面（按错最容易找回）；收藏、练习可选最新发布（预设）或最近标记
     if (tab === 'fav' || tab === 'prac' || tab === 'ni') rows.sort((a,b) => (p[tab][b.url]?.at || '').localeCompare(p[tab][a.url]?.at || ''));
+    if (ownSort && (f.own || 'new') === 'new') rows.sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
     const splitPay = tab !== 'fav' && tab !== 'prac' && tab !== 'ni' && !f.pay;
     if (splitPay) rows = rows.filter(hasPay).concat(rows.filter(j => !hasPay(j)));
     const firstNoPay = splitPay ? rows.findIndex(j => !hasPay(j)) : -1;
@@ -788,7 +790,7 @@
 
   /* ---------- 事件 ---------- */
   const bindF = (id, key, fn = e => e.target.value) => $(id).addEventListener(id === 'q' ? 'input' : 'change', e => { P().f[key] = fn(e); page = 0; save(); render(); });
-  bindF('q','q'); bindF('f-sort','sort');
+  bindF('q','q'); bindF('f-sort','sort'); bindF('f-own','own');
   bindF('f-pay','pay'); bindF('f-min','min', e => +e.target.value || 0); bindF('f-max','max', e => +e.target.value || 0);
   bindF('f-emp','emp'); bindF('f-wfh','wfh', e => e.target.checked);
   bindF('f-only','only', e => e.target.checked);
