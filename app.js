@@ -71,7 +71,7 @@
     const t = j.title + ' ' + (j.summary || '');
     if (j.role === 'japanese') {
       if (/translat|interpret|翻译|口译/i.test(j.title)) return 'jp_translation';
-      if (/customer|客服|service desk|support|helpdesk|client service|customer experience|客户服务/i.test(t)) return 'jp_service';
+      if (/customer|客服|service desk|(?<!trade )support|helpdesk|client service|customer experience|客户服务/i.test(t)) return 'jp_service';
       if (/sales|business develop|account manager|销售|业务/i.test(t)) return 'jp_sales';
       if (/software|engineer|developer|IT |技术|工程/i.test(t)) return 'jp_tech';
       if (/assistant|admin|finance|account|purchas|procure|HR|people|payroll|order|行政|财务|采购|会计|助理/i.test(t)) return 'jp_office';
@@ -133,7 +133,8 @@
     return r.key || '';
   };
   const reqKey = r => { const c = canon(r); return c ? 'fact:' + c : 'label:' + r.label.normalize('NFKC').toLowerCase().replace(/[\s，。、,.!?！？:：;；（）()]+/g,' ').trim(); };
-  const fit = r => { const k = reqKey(r), p = P(); return (k.startsWith('fact:') ? p.facts[k.slice(5)] : p.answers[k]) || 'unknown'; };
+  // 有学士学位的，SPM／Diploma 条件自动算符合
+  const fit = r => { const k = reqKey(r), p = P(); if ((k === 'fact:diploma' || k === 'fact:spm') && p.facts.bachelor === 'yes') return 'yes'; return (k.startsWith('fact:') ? p.facts[k.slice(5)] : p.answers[k]) || 'unknown'; };
   const setFit = (r, v) => { const p = P(), k = reqKey(r); if (k.startsWith('fact:')) p.facts[k.slice(5)] = v; else p.answers[k] = v; touchFacts(p); save(); };
   const required = j => (j.requirements || []).filter(r => !r.preferred);
   const unmetRatio = j => { const rq = required(j); return rq.length ? rq.filter(r => fit(r) === 'no').length / rq.length : 0; };
