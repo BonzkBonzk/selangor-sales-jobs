@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-25T14:17:00+08:00",
+"updatedAt": "2026-12-30T06:50:00+08:00",
 "nextUpdate": "",
 "jobs": [
 {
@@ -600,148 +600,6 @@
 "batch": "2026-11-25T23:30:00+08:00",
 "commission": "底薪 + 销售佣金",
 "commissionType": "yes",
-"checkedAt": "2026-11-25"
-},
-{
-"url": "https://my.jobstreet.com/job/96118951",
-"source": "JobStreet",
-"title": "Japanese speaking CS agent - WFH",
-"company": "Private Advertiser",
-"location": "Remote, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "RM8,500–RM9,000 / 月（底薪 + 固定津贴）",
-"summary": "在家工作的日语客服，每周 5 天。",
-"requirements": [
-{
-"label": "JLPT N1 或日语母语",
-"preferred": false
-},
-{
-"label": "英语 B1 以上",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-25",
-"batch": "2026-11-25T23:30:00+08:00",
-"checkedAt": "2026-11-25"
-},
-{
-"url": "https://my.jobstreet.com/job/96114603",
-"source": "JobStreet",
-"title": "Voice Support - Korean/Japanese speaker",
-"company": "Cognizant",
-"location": "Kuala Lumpur City Centre, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "",
-"summary": "地图服务的语音客服，用英语加韩语或日语（其一）。同公司另有日语帖。",
-"requirements": [
-{
-"label": "日语或韩语（其一）",
-"preferred": false
-},
-{
-"label": "英语口语清楚",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-25",
-"batch": "2026-11-25T23:30:00+08:00",
-"checkedAt": "2026-11-25"
-},
-{
-"url": "https://my.jobstreet.com/job/96115727",
-"source": "JobStreet",
-"title": "Personal Assistant to General Manager (Japanese Speaker)",
-"company": "PERSOL Malaysia（猎头）",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "RM8,000–RM12,000 / 月",
-"summary": "KL 一家 F&B 品牌的总经理助理，日英沟通。同猎头另有多则日语帖。",
-"requirements": [
-{
-"label": "日语和英语",
-"preferred": false
-},
-{
-"label": "2 年以上行政助理经验",
-"preferred": false
-},
-{
-"label": "Diploma 或学位",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-25",
-"batch": "2026-11-25T23:30:00+08:00",
-"checkedAt": "2026-11-25"
-},
-{
-"url": "https://my.jobstreet.com/job/96122471",
-"source": "JobStreet",
-"title": "IT Service Desk Team Lead - Japanese Speaker (N2 and Above)",
-"company": "PERSOL Malaysia（猎头）",
-"location": "Bangsar South, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "RM8,000–RM12,000 / 月",
-"summary": "日英双语 IT 服务台组长，带远程团队。",
-"requirements": [
-{
-"label": "JLPT N2 或以上",
-"preferred": false
-},
-{
-"label": "3–5 年 IT 服务台经验，1–2 年带团队",
-"preferred": false
-},
-{
-"label": "IT 相关 Diploma 或以上",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-25",
-"batch": "2026-11-25T23:30:00+08:00",
-"checkedAt": "2026-11-25"
-},
-{
-"url": "https://my.jobstreet.com/job/96122959",
-"source": "JobStreet",
-"title": "Cloud Platform Support Engineer II (English/Japanese speaking)",
-"company": "Guidewire",
-"location": "Kuala Lumpur City Centre, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "",
-"summary": "云平台技术支持（混合办公），轮班含周末。",
-"requirements": [
-{
-"label": "英语和日语流利（JLPT N1/N2 加分）",
-"preferred": false
-},
-{
-"label": "2 年以上客户技术支持经验",
-"preferred": false
-},
-{
-"label": "马来西亚公民或 PR",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-25",
-"batch": "2026-11-25T23:30:00+08:00",
 "checkedAt": "2026-11-25"
 },
 {
@@ -2338,148 +2196,6 @@
 "checkedAt": "2026-11-29"
 },
 {
-"url": "https://my.jobstreet.com/job/96126953",
-"source": "JobStreet",
-"title": "Team Leader Operations",
-"company": "APPSHILL CONSULTING SDN. BHD.",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM10,000–RM12,000 / 月",
-"summary": "日语客服中心（call center）组长，带一组客服、处理升级来电，要求弹性班次。",
-"requirements": [
-{
-"label": "日语和英语流利（说写）",
-"preferred": false
-},
-{
-"label": "2–4 年相关经验",
-"preferred": true
-},
-{
-"label": "能带团队、做绩效辅导",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-29",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-29"
-},
-{
-"url": "https://my.jobstreet.com/job/96140565",
-"source": "JobStreet",
-"title": "IT Service Desk Team Lead (Japanese Speaking)",
-"company": "ServiceOne Limited",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "带领远程 IT 服务台团队，用日语和英语给日语用户做技术支持（客服类）。",
-"requirements": [
-{
-"label": "会日语（日语和英语支持）",
-"preferred": false
-},
-{
-"label": "IT 服务台带团队经验",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-29",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-29"
-},
-{
-"url": "https://my.jobstreet.com/job/96164742",
-"source": "JobStreet",
-"title": "Executive Assistant to Managing Director ( Japanese Speaker)",
-"company": "Uchida MK Sdn Bhd",
-"location": "Shah Alam, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-27",
-"salary": "",
-"summary": "董事经理的执行助理，Shah Alam Seksyen 26。",
-"requirements": [
-{
-"label": "日语 N2 以上（必需）",
-"preferred": false
-},
-{
-"label": "专业英语",
-"preferred": false
-},
-{
-"label": "3 年以上执行助理经验",
-"preferred": false
-},
-{
-"label": "商科相关学士",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-29",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-29"
-},
-{
-"url": "https://www.maukerja.my/en/job/98cqL4WeSR-customer-service-officer-japanese-language",
-"source": "Maukerja",
-"title": "Customer Service Officer (Japanese Language)",
-"company": "Agensi Pekerjaan Asia Recruit Sdn Bhd",
-"location": "Bandar Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM9,000–RM11,000 / 月",
-"summary": "日语客服（电邮／在线聊天），周一至五 9am–6pm，提供培训和工作准证。同公司另有 4 则同类帖（Live Chat、Email Support、Customer Care 等）。",
-"requirements": [
-{
-"label": "精通日语",
-"preferred": false
-},
-{
-"label": "SPM／文凭",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-29",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-29"
-},
-{
-"url": "https://www.maukerja.my/en/job/GUqQ9C2y4b-technical-support-japanese-speaker",
-"source": "Maukerja",
-"title": "Technical Support (Japanese Speaker)",
-"company": "DXC Technology",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "IT 技术支持（软硬件问题），服务日语用户（客服类）。",
-"requirements": [
-{
-"label": "日语 JLPT N2（说写流利）",
-"preferred": false
-},
-{
-"label": "技术环境排障经验",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-29",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-29"
-},
-{
 "url": "https://my.hiredly.com/jobs/jobs-malaysia-nexea-venture-capital-angel-investment-network-job-business-development-executive-8",
 "source": "Hiredly",
 "title": "Business Development Executive",
@@ -2497,340 +2213,6 @@
 "firstSeen": "2026-11-29",
 "batch": "2026-11-30T00:30:00+08:00",
 "checkedAt": "2026-11-29"
-},
-{
-"url": "https://www.maukerja.my/en/job/6MBAwLEVjd-cloud-specialist-engineer-japanese-speaker",
-"source": "Maukerja",
-"title": "Cloud Specialist Engineer (Japanese Speaker)",
-"company": "DXC Technology",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "云端专家工程师（Azure／AWS 等），服务日本客户。",
-"requirements": [
-{
-"label": "日语 JLPT N1 或 BJT J2",
-"preferred": false
-},
-{
-"label": "云端认证",
-"preferred": true
-},
-{
-"label": "ITSM／ITIL",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://www.maukerja.my/en/job/hq7e9pxbf6-it-engineer-japanese-speaker-entry-level",
-"source": "Maukerja",
-"title": "IT Engineer (Japanese Speaker) - Entry level",
-"company": "DXC Technology",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "入门级 IT 工程师（日语），正文没读到日语等级。",
-"requirements": [
-{
-"label": "会日语（职称写明）",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://www.maukerja.my/en/job/telsM7IGqL-record-to-report-pec-analyst-japanese-speaker",
-"source": "Maukerja",
-"title": "Record to Report PEC Analyst (Japanese Speaker)",
-"company": "Roche",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "会计 R2R 分析（共享服务中心）。",
-"requirements": [
-{
-"label": "英语和日语（必需，说写）",
-"preferred": false
-},
-{
-"label": "ERP／会计系统",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://www.michaelpage.com.my/job-detail/order-management-o2c-japanese-speaker/ref/jn-112026-7152981",
-"source": "Michael Page",
-"title": "Order Management, O2C (Japanese Speaker)",
-"company": "Michael Page（猎头）",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "RM60,000–RM120,000 / 年",
-"summary": "跨国公司区域订单管理（O2C），可在家／混合。",
-"requirements": [
-{
-"label": "日语商务水平（JLPT 优先）",
-"preferred": false
-},
-{
-"label": "英语",
-"preferred": false
-},
-{
-"label": "订单管理／客服经验",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://www.michaelpage.com.my/job-detail/otc-analyst-order-management-japanese-or-korean-speaker/ref/jn-112026-7154495",
-"source": "Michael Page",
-"title": "OTC Analyst / Order Management (Japanese or Korean Speaker)",
-"company": "Michael Page（猎头）",
-"location": "Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-27",
-"salary": "RM60,000–RM96,000 / 年",
-"summary": "工业／制造业订单和财务处理，用日语或韩语处理订单问题。同猎头另有 1 则同类帖（OTC Specialist，日韩语）。",
-"requirements": [
-{
-"label": "日语或韩语",
-"preferred": false
-},
-{
-"label": "英语",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://www.michaelpage.com.my/job-detail/rtr-subject-matter-expert-japanese-speaker-malaysian-only/ref/jn-112026-7152783",
-"source": "Michael Page",
-"title": "RTR Subject Matter Expert - Japanese Speaker (Malaysian Only)",
-"company": "Michael Page（猎头）",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "RM172,800–RM211,200 / 年",
-"summary": "共享服务中心 RTR（记账到报表）专家，只限马来西亚人。",
-"requirements": [
-{
-"label": "日语商务水平（财务沟通和文件）",
-"preferred": false
-},
-{
-"label": "5 年以上 RTR 经验",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-mastercard-job-manager-account-management-8",
-"source": "Hiredly",
-"title": "Manager, Account Management",
-"company": "Mastercard",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-28",
-"salary": "",
-"summary": "大客户管理经理，同时管理多个客户关系，顾问式销售。",
-"requirements": [
-{
-"label": "日语流利",
-"preferred": false
-},
-{
-"label": "英语商务水平",
-"preferred": false
-},
-{
-"label": "顾问式销售",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-mastercard-job-executive-assistant-2",
-"source": "Hiredly",
-"title": "Executive Assistant",
-"company": "Mastercard",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "执行助理。",
-"requirements": [
-{
-"label": "日语母语级",
-"preferred": false
-},
-{
-"label": "英语商务水平",
-"preferred": false
-},
-{
-"label": "Office 熟练",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-mastercard-job-director-specialist-sales-martech",
-"source": "Hiredly",
-"title": "Director, Specialist Sales (MarTech)",
-"company": "Mastercard",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "",
-"summary": "营销科技专案销售总监，自己开发 leads。",
-"requirements": [
-{
-"label": "日语和英语流利",
-"preferred": false
-},
-{
-"label": "销售流程经验",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=0979bf37dea24896bbf27809860d39c9",
-"source": "MYFutureJobs",
-"title": "BUSINESS DEVELOPMENT MANAGER JAPANESE",
-"company": "JFC MALAYSIA SDN BHD",
-"location": "Batu Caves, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-27",
-"salary": "RM10,000 / 月",
-"summary": "日本食品（Kikkoman 体系）业务开发经理：维护和开发日本客户、处理投诉、采购新品。",
-"requirements": [
-{
-"label": "会日语（职称写明，对接日本客户）",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=e66ae6ef6d1647ba9c817ae0ec5e0075",
-"source": "MYFutureJobs",
-"title": "TA SOURCING SPECIALIST – JAPANESE SPEAKER",
-"company": "L’Oréal Malaysia Sdn Bhd",
-"location": "Petaling Jaya, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-27",
-"salary": "RM10,000 / 月",
-"summary": "人才招聘寻访专员（日语），正文没读到细节。",
-"requirements": [
-{
-"label": "会日语（职称写明）",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-11-30"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=076dfbcc39644b068abb05219e6135ce",
-"source": "MYFutureJobs",
-"title": "Senior Specialist, Renewal Sales (Native Japanese Speaker)",
-"company": "CONCENTRIX SREV MALAYSIA SDN BHD",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM10,000 / 月",
-"summary": "续约销售专员，负责指定客户区域的营收指标。薪资取自 MYFutureJobs 原帖（页面有显示）。",
-"requirements": [
-{
-"label": "日语母语（只限母语）",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-12-03"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=0a0d36686bf14b4187a88c40cb2477d5",
-"source": "MYFutureJobs",
-"title": "Sr. Advisor I, Cust service - Japanese",
-"company": "CONCENTRIX CVG MALAYSIA SDN BHD",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-25",
-"salary": "RM10,500 / 月",
-"summary": "日语客服高级顾问，三班制。同公司另有 1 则同类帖（Advisor I）。薪资取自 MYFutureJobs 原帖（页面有显示）。",
-"requirements": [
-{
-"label": "会日语（职称写明）",
-"preferred": false
-}
-],
-"firstSeen": "2026-11-30",
-"batch": "2026-11-30T00:30:00+08:00",
-"checkedAt": "2026-12-03"
 },
 {
 "url": "https://my.jobstreet.com/job/96204252",
@@ -2852,40 +2234,6 @@
 {
 "label": "IAM／网络安全或科技项目交付管理经验",
 "preferred": false
-}
-],
-"firstSeen": "2026-12-01",
-"batch": "2026-12-01T03:30:00+08:00",
-"checkedAt": "2026-12-01"
-},
-{
-"url": "https://my.hiredly.com/jobs/jobs-malaysia-hiredly-x-job-assistant-manager-kinto-sales-mobility",
-"source": "Hiredly",
-"title": "Assistant Manager, KINTO Sales & Mobility",
-"company": "Hiredly X（代招）",
-"location": "Bandar Utama, Selangor",
-"region": "selangor",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM6,000 – RM7,000 / 月",
-"summary": "汽车金融／KINTO 租车订阅销售与业务开发：推分期（HP）给 B2B 客户，经营 Toyota、Lexus 和二手车经销商关系，服务日本企业和外籍客户。要自备交通、全国出差。",
-"requirements": [
-{
-"label": "日语 JLPT N3 或 N2",
-"preferred": false
-},
-{
-"label": "至少 5 年销售或业务开发经验",
-"preferred": false
-},
-{
-"label": "汽车金融／车队／租车／银行产品经验",
-"preferred": true
-},
-{
-"label": "在日本公司做过销售",
-"preferred": true
 }
 ],
 "firstSeen": "2026-12-01",
@@ -2963,84 +2311,6 @@
 "requirements": [
 {
 "label": "日语（原帖写 essential）",
-"preferred": false
-}
-],
-"firstSeen": "2026-12-01",
-"batch": "2026-12-01T03:30:00+08:00",
-"checkedAt": "2026-12-01"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=bfe2036c5a73494fac7c9f8c28a576df",
-"source": "MYFutureJobs",
-"title": "Team Lead",
-"company": "TTEC CX Solutions",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM8,000 / 月",
-"summary": "日语客服中心组长，24/7 轮班。（薪资取自 MYFutureJobs 资料）",
-"requirements": [
-{
-"label": "英语、日语读写说优秀",
-"preferred": false
-},
-{
-"label": "能接受 24/7 轮班",
-"preferred": false
-}
-],
-"firstSeen": "2026-12-01",
-"batch": "2026-12-01T03:30:00+08:00",
-"checkedAt": "2026-12-01"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=56a4d68595b9461791435ec38d53103c",
-"source": "MYFutureJobs",
-"title": "Call center Trainer",
-"company": "TTEC CX Solutions",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM8,000 / 月",
-"summary": "日语客服中心培训师，24/7 轮班。（薪资取自 MYFutureJobs 资料）",
-"requirements": [
-{
-"label": "英语、日语读写说优秀",
-"preferred": false
-},
-{
-"label": "能接受 24/7 轮班",
-"preferred": false
-}
-],
-"firstSeen": "2026-12-01",
-"batch": "2026-12-01T03:30:00+08:00",
-"checkedAt": "2026-12-01"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=3b336c727aab491db7e0714cfa8de3b4",
-"source": "MYFutureJobs",
-"title": "Quality Assurance",
-"company": "TTEC CX Solutions",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"salary": "RM8,000 / 月",
-"summary": "日语客服中心质检（QA），24/7 轮班。（薪资取自 MYFutureJobs 资料）",
-"requirements": [
-{
-"label": "英语、日语读写说优秀",
-"preferred": false
-},
-{
-"label": "能接受 24/7 轮班",
 "preferred": false
 }
 ],
@@ -3400,36 +2670,6 @@
 {
 "label": "SPM 或 Diploma",
 "preferred": false
-}
-],
-"firstSeen": "2026-12-24",
-"batch": "2026-12-24T01:00:00+08:00"
-},
-{
-"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=0d85f3bd8bf442eba08ecc2962db6e88",
-"source": "MYFutureJobs",
-"title": "Customer Service (Japanese) - NON VOICE - KL",
-"company": "Agensi Pekerjaan Asia Recruit（猎头）",
-"location": "Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-26",
-"checkedAt": "2026-12-24",
-"salary": "RM11,000 / 月",
-"basic": "",
-"commission": "",
-"commissionType": "",
-"summary": "注意：职称写 NON VOICE（不用讲电话），正文却写只做电话，投之前要问清楚。不限国籍。同猎头还有一则职称写 LIVE CHAT & EMAIL，内容一样。",
-"requirements": [
-{
-"label": "日语沟通能力强",
-"preferred": false
-},
-{
-"label": "英语日常会话",
-"preferred": false,
-"key": "english"
 }
 ],
 "firstSeen": "2026-12-24",
@@ -4288,32 +3528,6 @@
 "requirements": [
 {
 "label": "日语（职称写明）",
-"preferred": false
-}
-],
-"firstSeen": "2026-12-24",
-"batch": "2026-12-24T01:00:00+08:00",
-"contract": true
-},
-{
-"url": "https://my.jobstreet.com/job/96185502",
-"source": "JobStreet",
-"title": "Japanese Speaker - Local Malaysian（内容审核）",
-"company": "EPS Malaysia",
-"location": "Bangsar South, Kuala Lumpur",
-"region": "kl",
-"role": "japanese",
-"sector": "other",
-"postedAt": "2026-11-29",
-"checkedAt": "2026-12-24",
-"salary": "RM6,000 – RM8,500 / 月",
-"basic": "",
-"commission": "",
-"commissionType": "",
-"summary": "收马来西亚人；内容审核和回复用户；24/7 轮班；12 个月合约；收应届生。",
-"requirements": [
-{
-"label": "日语读写说",
 "preferred": false
 }
 ],
@@ -5856,7 +5070,7 @@
 "sector": "other",
 "postedAt": "",
 "datePending": true,
-"checkedAt": "2026-12-24",
+"checkedAt": "2026-12-30",
 "salary": "RM8,000 – RM10,000 / 月",
 "basic": "",
 "commission": "",
@@ -5933,7 +5147,7 @@
 "sector": "other",
 "postedAt": "",
 "datePending": true,
-"checkedAt": "2026-12-24",
+"checkedAt": "2026-12-30",
 "salary": "",
 "basic": "",
 "commission": "",
@@ -6463,7 +5677,7 @@
 "role": "japanese",
 "sector": "other",
 "postedAt": "",
-"checkedAt": "2026-12-25",
+"checkedAt": "2026-12-30",
 "salary": "RM6,000 – RM8,000 / 月",
 "basic": "",
 "commission": "",
@@ -6731,6 +5945,928 @@
 "firstSeen": "2026-12-25",
 "contract": true,
 "batch": "2026-12-25T14:17:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=cd6235d4995e4f28968653da1be09630",
+"source": "MYFutureJobs",
+"title": "Support Associate - Japanese (B2B)",
+"company": "Agoda International (Malaysia)",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "RM8,900 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "订房网站的日语客服，对接酒店等合作伙伴：说明账户和服务、处理问题。24/7 轮班，含夜班、周末和公共假日。",
+"requirements": [
+{
+"label": "日语 N1，或日语母语",
+"preferred": false
+},
+{
+"label": "英语",
+"preferred": false,
+"key": "english"
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.jobstreet.com/job/96688094",
+"source": "JobStreet",
+"title": "Business Development Manager (Japanese speaker)",
+"company": "Peter Stuyvesant Travel",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-29",
+"checkedAt": "2026-12-30",
+"salary": "RM9,000 – RM9,500 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "开发日本市场的企业差旅新客户，从找客户到签约都自己来，有业绩目标。偏开发新客，不是维护旧客户。",
+"requirements": [
+{
+"label": "马来西亚人要 JLPT N2 或以上（或日语母语）",
+"preferred": false
+},
+{
+"label": "Diploma 或学位",
+"preferred": false
+},
+{
+"label": "1 年以上 B2B 销售或业务开发经验",
+"preferred": false
+},
+{
+"label": "有自己开发企业客户的成绩",
+"preferred": false
+},
+{
+"label": "英语读写和口语良好",
+"preferred": false,
+"key": "english"
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=27b9ae3a900e4ac4aaba59c1b281a9e6",
+"source": "MYFutureJobs",
+"title": "Service Desk Team Lead (Japanese Speaking)",
+"company": "ServiceOne Solutions Malaysia",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-29",
+"checkedAt": "2026-12-30",
+"salary": "RM9,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "带远程的日英双语 IT 客服团队：看工单、处理升级问题、培训和做报告。轮班，周一到周日含公共假日。同公司在 JobStreet 也贴了同一则。",
+"requirements": [
+{
+"label": "日语和英语流利（说和写）",
+"preferred": false
+},
+{
+"label": "IT 相关 Diploma 或以上",
+"preferred": false
+},
+{
+"label": "3–5 年 IT 客服或技术支持经验",
+"preferred": false
+},
+{
+"label": "1–2 年带团队经验",
+"preferred": false
+},
+{
+"label": "Windows、macOS、ServiceNow 等工单系统",
+"preferred": false
+},
+{
+"label": "支持过日语用户",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.jobstreet.com/job/96655997",
+"source": "JobStreet",
+"title": "Japanese Speaker-Travel Consultant (日本語スピーカー/トラベルコンサルタント職)",
+"company": "TASKAL RESOURCES",
+"location": "KL Sentral, Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-25",
+"checkedAt": "2026-12-30",
+"salary": "RM4,000 – RM5,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "旅游客服：用电话、邮件和聊天帮日本客人改机票、处理航班取消和旅途中的急事。有入职培训，收应届生；轮班，每周休 2 天。",
+"requirements": [
+{
+"label": "日语 N1 或 N2（日文原文写高级到母语程度）",
+"preferred": false
+},
+{
+"label": "沟通能力好",
+"preferred": false
+},
+{
+"label": "旅游或航空业经验",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.jobstreet.com/job/96666535",
+"source": "JobStreet",
+"title": "Senior Software Developer (Java) - Hybrid Work",
+"company": "LOGISTEED Malaysia",
+"location": "Bandar Baru Bangi, Selangor（Hybrid）",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本物流公司的仓库系统开发和维护，带组员、做代码审查。",
+"requirements": [
+{
+"label": "电脑或 IT 学位",
+"preferred": false
+},
+{
+"label": "5 年以上软件开发经验，精通 Java",
+"preferred": false
+},
+{
+"label": "数据库和 SQL",
+"preferred": false
+},
+{
+"label": "英语",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "日语或华语",
+"preferred": true
+},
+{
+"label": "物流或仓库系统经验",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"jpBonus": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.jobstreet.com/job/96679567",
+"source": "JobStreet",
+"title": "Associate - Trust & Safety 5A",
+"company": "Genpact Pharmalink",
+"location": "Bandar Sunway, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "职称是内容安全审核，但内文写的是整理信用资料和风险报告，面试时要问清楚做什么。轮班，在办公室上班。",
+"requirements": [
+{
+"label": "日语精通（原文写 C2 程度）",
+"preferred": false
+},
+{
+"label": "商科、经济或金融学位",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.hiredly.com/jobs/jobs-malaysia-deloitte-regional-services-center-sdn-bhd-job-t-t-manager-customer-japanese-client-services-sea-3",
+"source": "Hiredly",
+"title": "T&T Manager - Customer - Japanese Client Services - SEA",
+"company": "Deloitte",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "帮东南亚的日本企业做市场策略、CRM 和客户体验的顾问经理，要带项目。同公司另有 1 则同类帖（AI & Data）。",
+"requirements": [
+{
+"label": "日语母语级＋英语商务，或英语母语级＋日语商务流利",
+"preferred": false
+},
+{
+"label": "顾问公司经验（策略或营销）",
+"preferred": false
+},
+{
+"label": "做过提案并拿下项目",
+"preferred": false
+},
+{
+"label": "东南亚相关顾问经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.hiredly.com/jobs/jobs-malaysia-sanofi-aventis-job-senior-specialist-quality-services-product-complaints-japanese-speaker",
+"source": "Hiredly",
+"title": "Senior Specialist Quality Services - Product Complaints (Japanese Speaker)",
+"company": "Sanofi",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-29",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "处理药品和医疗器材的品质投诉：登记、翻译成英文、跟进调查到结案。注意：职称写日语，内文的语言却写韩语，申请前要先问清楚。",
+"requirements": [
+{
+"label": "会日语（职称写明）",
+"preferred": false
+},
+{
+"label": "药学背景",
+"preferred": false
+},
+{
+"label": "1–2 年经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://my.hiredly.com/jobs/jobs-malaysia-merck-sharp-dohme-job-specialist-meeting-services-support-japanese-speaker",
+"source": "Hiredly",
+"title": "Specialist, Meeting Services Support (Japanese Speaker)",
+"company": "MSD（Merck Sharp & Dohme）",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-26",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "药厂的会议行政和付款：开供应商和采购单、活动对账、处理付款问题。",
+"requirements": [
+{
+"label": "日语商务流利（读写和口语）",
+"preferred": false
+},
+{
+"label": "商科、会计或相关学位",
+"preferred": false
+},
+{
+"label": "3 年以上会议、财务或采购付款经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=7eb95ba889a44d9a8be8fbdd681664a7",
+"source": "MYFutureJobs",
+"title": "BUSINESS DEVELOPMENT MANAGER JAPANESE",
+"company": "JFC MALAYSIA SDN BHD",
+"location": "Batu Caves, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-29",
+"checkedAt": "2026-12-30",
+"salary": "RM10,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本食品公司的业务开发经理：维护和开发日本客户、处理投诉。11 月贴过，12 月 29 日重新贴。",
+"requirements": [
+{
+"label": "会日语（职称写明，对接日本客户）",
+"preferred": false
+},
+{
+"label": "学位或同等学历",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=9eee5ed5bf334d0198318c19214d20be",
+"source": "MYFutureJobs",
+"title": "Gen Acct Ops Manager - Japanese",
+"company": "Accenture Technology Solutions",
+"location": "Subang Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-24",
+"checkedAt": "2026-12-30",
+"salary": "RM13,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "带总账团队处理日本市场的月结、对账和报表，对接日本客户。合约工，原帖没写合约多久。日语要求前后不一：开头写母语级，条件写商务流利。",
+"requirements": [
+{
+"label": "日语母语级或商务流利（读写和口语）",
+"preferred": false
+},
+{
+"label": "英语商务流利",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "总账和月结经验",
+"preferred": false
+},
+{
+"label": "带会计团队的经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"contract": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=73c8cb08aec04257a1f8b6101c85edd4",
+"source": "MYFutureJobs",
+"title": "Brand Executive (Japanese Speaker)",
+"company": "Geometry Global",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-29",
+"checkedAt": "2026-12-30",
+"salary": "RM5,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "广告公司的客户执行：对接日本客户、开会、跟进活动和预算、检查日文宣传内容。合约工，原帖没写合约多久。",
+"requirements": [
+{
+"label": "日语 N1 或 N2，商务流利",
+"preferred": false
+},
+{
+"label": "英语工作流利",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "了解广告公司流程",
+"preferred": false
+},
+{
+"label": "1 年以上广告或营销公司经验",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"contract": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=4ffc7e12f36e4aa7a27551604650e40b",
+"source": "MYFutureJobs",
+"title": "Administration Executive (Japanese Speaker) - 13710",
+"company": "eeevo recruit（猎头）",
+"location": "Telok Panglima Garang, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "RM4,000 – RM5,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本电子零件厂的行政和人事：对接日本总部、翻译日英马文件、改 SOP。另有津贴 RM120–150，年终奖金平均约 2 个月。",
+"requirements": [
+{
+"label": "日语 N3 或以上",
+"preferred": false
+},
+{
+"label": "学位（商业管理或相关）",
+"preferred": false
+},
+{
+"label": "3 年以上制造业经验",
+"preferred": false
+},
+{
+"label": "会华语",
+"preferred": false
+},
+{
+"label": "英语和马来语沟通良好",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "日语 N2",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=e24729684568472ca24cf26c9b84fc15",
+"source": "MYFutureJobs",
+"title": "Sales Executive (Japanese Speaker)",
+"company": "Equinox Proptech",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "RM7,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "向想搬来或投资马来西亚的日本客人卖房和租房：带看房、谈价钱、处理合约。原帖没写佣金。",
+"requirements": [
+{
+"label": "会日语（和日本客户沟通）",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=ae55160db8ac46ac93fb56d324bdde03",
+"source": "MYFutureJobs",
+"title": "Service Desk Analyst (Japanese Speaker)",
+"company": "Two95 International（猎头）",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "IT 客服：用电话、聊天和邮件处理电脑、Microsoft 365 和 VPN 问题。合约 12 个月，在办公室上正常班。",
+"requirements": [
+{
+"label": "日语和英语流利",
+"preferred": false
+},
+{
+"label": "马来西亚公民或 RP-T 持有人",
+"preferred": false
+},
+{
+"label": "4 年以上 IT 客服经验",
+"preferred": false
+},
+{
+"label": "SharePoint 管理经验",
+"preferred": false
+},
+{
+"label": "ServiceNow、Nexthink、Active Directory 经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"contract": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=610ee2a78a494526b4c29e3ff220a2f7",
+"source": "MYFutureJobs",
+"title": "Payroll SE / Executive (Japanese / Mandarin Speaker)",
+"company": "OS HRS",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-24",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "帮中国客户算薪水、对账和出报表。职称写日语或华语，内文只提中国客户。",
+"requirements": [
+{
+"label": "会日语（职称写日语或华语）",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"jpBonus": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=e298557849964b23a3c71e52c480afa1",
+"source": "MYFutureJobs",
+"title": "Senior Executive (Business Development) - 13980",
+"company": "eeevo recruit（猎头）",
+"location": "Subang Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-29",
+"checkedAt": "2026-12-30",
+"salary": "最高 RM6,000 / 月（可议）",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本贸易公司的新部门，开发新客户和材料供应生意。奖金至少 2 个月，雇主 EPF 15%；要出差。",
+"requirements": [
+{
+"label": "商业、贸易或供应链学位",
+"preferred": false
+},
+{
+"label": "3–5 年销售推广或业务开发经验",
+"preferred": false
+},
+{
+"label": "B2B 工业销售经验（汽车或原料）",
+"preferred": false
+},
+{
+"label": "英语和马来语良好",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "会日语或华语",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"jpBonus": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=6af6c7b0552c44e2836841a400cd49a3",
+"source": "MYFutureJobs",
+"title": "Sales Assistant - 13933",
+"company": "eeevo recruit（猎头）",
+"location": "Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-28",
+"checkedAt": "2026-12-30",
+"salary": "RM4,000 – RM6,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本机械贸易公司的销售助理：安排进出口和清关、下单、报价，和日本总部联络。会日语另有语言津贴；周一到周五。",
+"requirements": [
+{
+"label": "Diploma 或以上",
+"preferred": false
+},
+{
+"label": "2 年以上进出口、物流或销售支援经验",
+"preferred": false
+},
+{
+"label": "英语和马来语沟通良好",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "会日语",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"jpBonus": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://candidates.myfuturejobs.gov.my/search-jobs/description?jobId=426b83ad452a41279a79356721d4f0fa",
+"source": "MYFutureJobs",
+"title": "3D Character Modeller",
+"company": "Polygon Pictures Malaysia",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-24",
+"checkedAt": "2026-12-30",
+"salary": "RM5,000 / 月",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本动画公司的 3D 角色建模，也要带新人。合约工，原帖没写合约多久。",
+"requirements": [
+{
+"label": "5 年以上动画业经验",
+"preferred": false
+},
+{
+"label": "Maya、ZBrush、Substance 3D Painter、Unreal Engine",
+"preferred": false
+},
+{
+"label": "Diploma 或以上",
+"preferred": false
+},
+{
+"label": "英语沟通良好",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "日语和华语",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"jpBonus": true,
+"contract": true,
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://www.maukerja.my/en/job/GU7UUE2y4b-accounts-payable-analyst-japanese-speaker",
+"source": "Maukerja",
+"title": "Accounts Payable Analyst (Japanese Speaker)",
+"company": "Roche",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-25",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "应付账款：处理发票和付款、供应商对账、月结和报表。",
+"requirements": [
+{
+"label": "日语和英语良好（读写和口语）",
+"preferred": false
+},
+{
+"label": "会计、金融或商科学位",
+"preferred": false
+},
+{
+"label": "2 年以上会计交易经验",
+"preferred": false
+},
+{
+"label": "会用 SAP 或其他 ERP",
+"preferred": false
+},
+{
+"label": "共享服务中心经验",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://www.maukerja.my/en/job/QlKCDr3DOV-record-to-report-crm-analyst-japanese-speaker",
+"source": "Maukerja",
+"title": "Record to Report CRM Analyst (Japanese Speaker)",
+"company": "Roche",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-24",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "应收账款和资金：入账、对账、看客户信用、跟进收款，支援日本同事。",
+"requirements": [
+{
+"label": "日语和英语良好",
+"preferred": false
+},
+{
+"label": "会计、金融或商科 Diploma 或学位",
+"preferred": false
+},
+{
+"label": "3–5 年应收账款或会计经验",
+"preferred": false
+},
+{
+"label": "会用 SAP 或其他 ERP",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://www.maukerja.my/en/job/m24GRFyGyW-finance-administration-delivery-procure-to-pay-japanese-bilingual",
+"source": "Maukerja",
+"title": "Finance - Administration Delivery - Procure to Pay ( Japanese Bilingual)",
+"company": "IBM",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-25",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "日本客户的应付账款：发票入账、付款、月结、供应商资料和报税相关工作。",
+"requirements": [
+{
+"label": "日语 N3 或以上，读写流利",
+"preferred": false
+},
+{
+"label": "英语流利",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "4 年以上应付账款经验",
+"preferred": false
+},
+{
+"label": "懂日本税务规定",
+"preferred": false
+},
+{
+"label": "会用 SAP／Ariba 和 Excel",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://www.maukerja.my/en/job/WzwzRI5nMZ-finance-operations-analyst-accounts-payable-travel-expenses-japanese-bilingual",
+"source": "Maukerja",
+"title": "Finance Operations Analyst – Accounts Payable - Travel Expenses – Japanese Bilingual",
+"company": "IBM",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-26",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "处理发票、付款和员工差旅报销，核对单据和供应商资料。同公司另有 2 则同类帖（高级分析员、发票品质检查）。",
+"requirements": [
+{
+"label": "日语 N2 或以上",
+"preferred": false
+},
+{
+"label": "会计、金融或商科 Diploma 或学位",
+"preferred": false
+},
+{
+"label": "2–5 年应付账款、报销或财务营运经验",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://www.maukerja.my/en/job/zwN081cteI-it-engineer-japanese-speaker-fresh-grad-may-2027",
+"source": "Maukerja",
+"title": "IT Engineer - Japanese Speaker (Fresh Grad May 2027)",
+"company": "DXC Technology",
+"location": "Petaling Jaya, Selangor",
+"region": "selangor",
+"role": "japanese",
+"sector": "other",
+"postedAt": "2026-12-25",
+"checkedAt": "2026-12-30",
+"salary": "",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "IT 系统支援：处理故障、更新和客户问题。其他科系也可以申请，有培训；职称写明给 2027 年 5 月的应届生。同公司另有 1 则同类帖（资安分析员）。",
+"requirements": [
+{
+"label": "日语 N1、N2 或 N3",
+"preferred": false
+},
+{
+"label": "电脑、工程、IT 或相关学位（其他科系可申请）",
+"preferred": false
+},
+{
+"label": "英语良好",
+"preferred": false,
+"key": "english"
+},
+{
+"label": "Windows server、Linux 或编程经验",
+"preferred": true
+}
+],
+"firstSeen": "2026-12-30",
+"batch": "2026-12-30T06:50:00+08:00"
+},
+{
+"url": "https://malaysia.indeed.com/viewjob?jk=052fec818eb97b29",
+"source": "Indeed",
+"title": "Luxury Goods Valuer (Japanese Speaker)",
+"company": "Eco Ring Malaysia",
+"location": "Bukit Bintang, Kuala Lumpur",
+"region": "kl",
+"role": "japanese",
+"sector": "other",
+"postedAt": "",
+"checkedAt": "2026-12-30",
+"salary": "RM4,200 – RM5,700 / 月（底薪）",
+"basic": "",
+"commission": "",
+"commissionType": "",
+"summary": "二手名牌收购店：学鉴定名牌、接待卖货的客人、和日本经理沟通，有收购业绩目标。不用经验，有培训；试用期 4 个月 RM4,000。周末和公共假日要上班，每月休 8–10 天。",
+"requirements": [
+{
+"label": "日语 N3 或以上，能和日本经理沟通",
+"preferred": false
+},
+{
+"label": "愿意周末和公共假日上班",
+"preferred": false
+}
+],
+"firstSeen": "2026-12-30",
+"datePending": true,
+"batch": "2026-12-30T06:50:00+08:00"
 }
 ]
 }
